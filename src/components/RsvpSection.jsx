@@ -45,10 +45,10 @@ export const RsvpSection = () => {
 
     // Compose formatted WhatsApp greeting message
     const message = [
-      `🌸 *GRIHA PRAVESHAM RSVP* 🌸`,
+      `🌸 *GRUHA PRAVESHAM RSVP* 🌸`,
       `Namaste *${invitationConfig.family.hosts}*,`,
       ``,
-      `We received your divine Griha Pravesham invitation for *Sunday, 13th December 2026* at *Sri Sai Nilayam*.`,
+      `We received your divine Gruha Pravesham invitation for *Sunday, 13th December 2026* at *Sri Sai Nilayam*.`,
       ``,
       `👤 *Guest Name:* ${formData.guestName.trim()}`,
       `👥 *Number of Guests:* ${formData.guestCount}`,

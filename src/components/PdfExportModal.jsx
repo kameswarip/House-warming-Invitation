@@ -54,7 +54,7 @@ export const PdfExportModal = ({ isOpen, onClose }) => {
               High Quality Keepsake Card
             </h5>
             <p className="font-sans text-muted small mb-4">
-              You can instantly generate and download a clean, high-resolution PDF copy of this Griha Pravesham invitation or print it on paper.
+              You can instantly generate and download a clean, high-resolution PDF copy of this Gruha Pravesham invitation or print it on paper.
             </p>
 
             <div className="p-3 bg-light rounded-3 border border-warning-subtle text-start mb-4">

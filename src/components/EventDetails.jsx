@@ -46,9 +46,9 @@ export const EventDetails = () => {
     const icsContent = [
       "BEGIN:VCALENDAR",
       "VERSION:2.0",
-      "PRODID:-//Griha Pravesham Invitation//EN",
+      "PRODID:-//Gruha Pravesham Invitation//EN",
       "BEGIN:VEVENT",
-      "UID:" + Date.now() + "@grihapravesham.invitation",
+      "UID:" + Date.now() + "@gruhapravesham.invitation",
       "DTSTAMP:20261129T000000Z",
       "DTSTART:20261213T010000Z",
       "DTEND:20261213T093000Z",
@@ -63,7 +63,7 @@ export const EventDetails = () => {
     const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
     const link = document.createElement('a');
     link.href = window.URL.createObjectURL(blob);
-    link.setAttribute('download', 'Griha_Pravesham_Invitation.ics');
+    link.setAttribute('download', 'Gruha_Pravesham_Invitation.ics');
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);

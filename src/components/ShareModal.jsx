@@ -17,7 +17,7 @@ export const ShareModal = ({ isOpen, onClose }) => {
 
   if (!isOpen) return null;
 
-  const currentUrl = typeof window !== 'undefined' ? window.location.href : 'https://grihapravesham.invitation.site';
+  const currentUrl = typeof window !== 'undefined' ? window.location.href : 'https://gruhapravesham.invitation.site';
 
   const shareText = `${invitationConfig.share.text}\n${currentUrl}`;
 
@@ -87,7 +87,7 @@ export const ShareModal = ({ isOpen, onClose }) => {
           {/* Modal Body */}
           <div className="modal-body py-4 text-center">
             <p className="font-sans text-muted small mb-4">
-              Invite your dear friends, family, and loved ones to the Griha Pravesham celebration via WhatsApp or direct link.
+              Invite your dear friends, family, and loved ones to the Gruha Pravesham celebration via WhatsApp or direct link.
             </p>
 
             {/* WhatsApp Share Button */}

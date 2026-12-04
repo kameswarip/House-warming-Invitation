@@ -82,7 +82,7 @@ export const CountdownTimer = () => {
                 <div className="py-3 royal-hairline-band my-2">
                   <LotusMotif size={44} className="mb-2" />
                   <h4 className="font-decorative text-maroon-royal fw-bold">
-                    The Sacred Griha Pravesham is Here!
+                    The Sacred Gruha Pravesham is Here!
                   </h4>
                   <p className="font-royal text-muted mb-0">
                     We eagerly await your gracious presence at Sri Sai Nilayam.

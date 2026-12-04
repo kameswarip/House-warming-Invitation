@@ -28,7 +28,7 @@ export const NavbarActions = ({
           </span>
           <span className="text-gold-antique d-none d-sm-inline">•</span>
           <span className="font-royal text-gold-deep small fw-semibold d-none d-sm-inline">
-            Griha Pravesham
+            Gruha Pravesham
           </span>
         </div>
 

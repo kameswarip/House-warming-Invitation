@@ -9,7 +9,7 @@ export const invitationConfig = {
     sloka: "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ । నిర్విఘ్నం కురు మే దేవ సర్వకార్యేషు సర్వదా ॥",
     blessingEnglish: "With the divine blessings of the Almighty, Lord Venkateswara Swamy, and our revered elders",
     blessingTelugu: "దైవ కృప మరియు పెద్దల ఆశీస్సులతో",
-    ceremonyTitle: "Griha Pravesham Ceremony",
+    ceremonyTitle: "Gruha Pravesham Ceremony",
     ceremonySubtitle: "Traditional Housewarming & Vastu Shanti Celebration",
     ceremonyTeluguTitle: "నూతన గృహప్రవేశ మహోత్సవం",
     invitationNote: "We cordially invite you and your family to join us in our joy and celebrations as we step into our new abode and seek divine blessings for health, peace, and prosperity.",
@@ -31,8 +31,8 @@ export const invitationConfig = {
     auspiciousMuhurtham: "08:08 AM (ఉదయం 08:08 ని||లకు)",
     // Target time for live countdown timer (2026-12-13 at 08:08 IST)
     targetCountdownDate: "2026-12-13T08:08:00+05:30",
-    calendarSummary: "Griha Pravesham Ceremony - Medapati Family",
-    calendarDescription: "Join us for the auspicious Griha Pravesham (Housewarming) Ceremony and Lunch Feast at Sri Sai Nilayam.",
+    calendarSummary: "Gruha Pravesham Ceremony - Medapati Family",
+    calendarDescription: "Join us for the auspicious Gruha Pravesham (Housewarming) Ceremony and Lunch Feast at Sri Sai Nilayam.",
   },
 
   // Detailed Rituals Schedule
@@ -60,7 +60,7 @@ export const invitationConfig = {
     },
     {
       time: "08:08 AM",
-      title: "Griha Pravesham & Maha Mangala Harathi",
+      title: "Gruha Pravesham & Maha Mangala Harathi",
       teluguTitle: "శుభ గృహప్రవేశం & మహా మంగళ హారతి",
       description: "Auspicious royal first entry into the threshold with the sacred Kalash during the 08:08 AM Subha Muhurtham.",
       icon: "crown",
@@ -125,8 +125,8 @@ export const invitationConfig = {
 
   // Share & Footer details
   share: {
-    title: "Griha Pravesham Invitation - Medapati Family",
-    text: "🌸 *Griha Pravesham Invitation* 🌸\n\nWith the divine blessings of the Almighty, we warmly invite you and your family to our new home's Housewarming Ceremony on Sunday, 13th December 2026.\n\n📍 *Venue:* Sri Sai Nilayam, Anakapalli, Andhra Pradesh.\n\nKindly view our digital invitation card here:",
+    title: "Gruha Pravesham Invitation - Medapati Family",
+    text: "🌸 *Gruha Pravesham Invitation* 🌸\n\nWith the divine blessings of the Almighty, we warmly invite you and your family to our new home's Housewarming Ceremony on Sunday, 13th December 2026.\n\n📍 *Venue:* Sri Sai Nilayam, Anakapalli, Andhra Pradesh.\n\nKindly view our digital invitation card here:",
   },
 
   footer: {

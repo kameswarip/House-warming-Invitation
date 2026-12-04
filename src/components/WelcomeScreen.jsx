@@ -67,7 +67,7 @@ export const WelcomeScreen = ({ isEntered, onEnterInvitation, onStartMusic }) =>
             {invitationConfig.sacred.ganeshaTelugu}
           </div>
           <h2 className="font-decorative gold-text-metallic fs-4 fw-bold my-1 text-uppercase">
-            GRIHA PRAVESHAM
+            GRUHA PRAVESHAM
           </h2>
           <div className="font-telugu text-maroon-royal small fw-bold">
             {invitationConfig.sacred.ceremonyTeluguTitle}
@@ -100,7 +100,7 @@ export const WelcomeScreen = ({ isEntered, onEnterInvitation, onStartMusic }) =>
                 Auspicious
               </span>
               <div className="font-decorative gold-text-metallic fs-5 fw-bold text-uppercase">
-                Griha Pravesham
+                Gruha Pravesham
               </div>
               <div className="font-telugu text-maroon-royal fs-6 fw-bold mt-1">
                 గృహప్రవేశ ఆహ్వానం

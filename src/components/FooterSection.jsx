@@ -107,7 +107,7 @@ export const FooterSection = ({ onShareClick, onPrintClick }) => {
         {/* Copyright / Auspicious blessing */}
         <div className="mt-4 pt-3 px-2 mx-auto border-top border-warning border-opacity-25 small font-sans" style={{ color: '#FFF8E7', maxWidth: '540px' }}>
           <div className="text-center" style={{ lineHeight: '1.5' }}>
-            Designed with <Heart size={13} className="text-danger fill-danger mx-1 align-text-bottom" /> for Medapati Family Griha Pravesham • 2026
+            Designed with <Heart size={13} className="text-danger fill-danger mx-1 align-text-bottom" /> for Medapati Family Gruha Pravesham • 2026
           </div>
           <div className="mt-1 font-telugu" style={{ fontSize: '0.76rem', color: '#FFE58F' }}>
             ॥ శుభమస్తు • అవిఘ్నమస్తు • ఐశ్వర్యమస్తు ॥
