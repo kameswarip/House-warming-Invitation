@@ -19,6 +19,14 @@ export function App() {
 
   const userToggledMusicRef = useRef(false);
 
+  // Always start at the top of the page on reload
+  useEffect(() => {
+    if ('scrollRestoration' in window.history) {
+      window.history.scrollRestoration = 'manual';
+    }
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+  }, []);
+
   // Auto-start auspicious Raga Hamsadhwani flute on first user interaction (unless muted)
   useEffect(() => {
     const startOnFirstInteraction = () => {
