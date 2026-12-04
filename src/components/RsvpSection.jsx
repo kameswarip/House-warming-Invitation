@@ -48,7 +48,7 @@ export const RsvpSection = () => {
       `🌸 *GRIHA PRAVESHAM RSVP* 🌸`,
       `Namaste *${invitationConfig.family.hosts}*,`,
       ``,
-      `We received your divine Griha Pravesham invitation for *Sunday, 20th December 2026* at *Sri Sai Nilayam*.`,
+      `We received your divine Griha Pravesham invitation for *Sunday, 13th December 2026* at *Sri Sai Nilayam*.`,
       ``,
       `👤 *Guest Name:* ${formData.guestName.trim()}`,
       `👥 *Number of Guests:* ${formData.guestCount}`,
@@ -84,7 +84,7 @@ export const RsvpSection = () => {
     <section id="rsvp" className="rsvp-section py-5 position-relative">
       <div className="container">
         {/* Section Heading */}
-        <div className="text-center mb-4">
+        <div className="text-center mb-4" data-reveal="up-to-bottom">
           <div className="d-flex align-items-center justify-content-center gap-2 mb-2">
             <LotusMotif size={24} />
             <span className="font-royal text-gold-deep small fw-bold text-uppercase letter-spacing-2">
@@ -104,12 +104,8 @@ export const RsvpSection = () => {
         </div>
 
         <div className="row justify-content-center">
-          <div className="col-12 col-lg-8">
-            <div className="royal-card p-4 p-md-5 position-relative">
-              <OrnateCorner position="top-left" />
-              <OrnateCorner position="top-right" />
-              <OrnateCorner position="bottom-left" />
-              <OrnateCorner position="bottom-right" />
+          <div className="col-12 col-lg-8" data-reveal="right-to-bottom">
+            <div className="royal-guestbook-form py-3 px-2 px-md-4 position-relative">
 
               {submitted ? (
                 <div className="text-center py-4">

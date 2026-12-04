@@ -1,6 +1,8 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { invitationConfig } from './config/invitationConfig';
-import { WelcomeScreen } from './components/WelcomeScreen';
+import { indianMusicPlayer } from './utils/indianMusicPlayer';
+import { CurtainReveal } from './components/CurtainReveal';
+import { RoyalBorderFrame } from './components/RoyalBorderFrame';
+import { MangoToran } from './components/motifs/TraditionalMotifs';
 import { InvitationSection } from './components/InvitationSection';
 import { CountdownTimer } from './components/CountdownTimer';
 import { EventDetails } from './components/EventDetails';
@@ -12,22 +14,66 @@ import { PdfExportModal } from './components/PdfExportModal';
 import { Volume2, VolumeX } from 'lucide-react';
 
 export function App() {
-  const [isEntered, setIsEntered] = useState(false);
   const [isPlayingMusic, setIsPlayingMusic] = useState(false);
   const [isShareModalOpen, setIsShareModalOpen] = useState(false);
   const [isPdfModalOpen, setIsPdfModalOpen] = useState(false);
 
-  const audioRef = useRef(null);
+  const userToggledMusicRef = useRef(false);
 
-  // Toggle festive background audio
+  // Auto-start auspicious Raga Hamsadhwani flute on first user interaction (unless muted)
+  useEffect(() => {
+    const startOnFirstInteraction = () => {
+      if (userToggledMusicRef.current || indianMusicPlayer.isPlaying) return;
+      indianMusicPlayer
+        .start()
+        .then(() => setIsPlayingMusic(true))
+        .catch(() => {});
+    };
+
+    window.addEventListener('pointerdown', startOnFirstInteraction, { once: true });
+    window.addEventListener('keydown', startOnFirstInteraction, { once: true });
+
+    return () => {
+      window.removeEventListener('pointerdown', startOnFirstInteraction);
+      window.removeEventListener('keydown', startOnFirstInteraction);
+      indianMusicPlayer.stop();
+    };
+  }, []);
+
+  // Bidirectional scroll-reveal observer (animates on both scroll down & scroll up)
+  useEffect(() => {
+    const targets = document.querySelectorAll('[data-reveal]');
+    if (!targets.length) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+          } else {
+            entry.target.classList.remove('is-visible');
+          }
+        });
+      },
+      {
+        threshold: 0.08,
+        rootMargin: '0px 0px -24px 0px',
+      }
+    );
+
+    targets.forEach((el) => observer.observe(el));
+    return () => observer.disconnect();
+  }, []);
+
+  // Toggle festive Raga Hamsadhwani background audio
   const toggleMusic = () => {
-    if (!audioRef.current) return;
-
+    userToggledMusicRef.current = true;
     if (isPlayingMusic) {
-      audioRef.current.pause();
+      indianMusicPlayer.stop();
       setIsPlayingMusic(false);
     } else {
-      audioRef.current.play()
+      indianMusicPlayer
+        .start()
         .then(() => setIsPlayingMusic(true))
         .catch((err) => {
           console.warn("Audio play prevented by browser:", err);
@@ -36,35 +82,22 @@ export function App() {
     }
   };
 
-  // Start music upon welcome screen button click
-  const handleStartMusic = () => {
-    if (!audioRef.current) return;
-    audioRef.current.play()
-      .then(() => setIsPlayingMusic(true))
-      .catch(() => {
-        // Autoplay may need direct user toggle
-      });
-  };
-
   return (
     <div className="indian-pattern-bg min-vh-100 position-relative text-dark">
-      {/* Background Traditional Music Audio Element */}
-      <audio
-        ref={audioRef}
-        src={invitationConfig.audio.url}
-        loop
-        preload="auto"
-      />
 
-      {/* 1. Welcome Screen with Royal Parting Curtains */}
-      <WelcomeScreen
-        isEntered={isEntered}
-        onEnterInvitation={() => setIsEntered(true)}
-        onStartMusic={handleStartMusic}
-      />
+      {/* 1. Realistic Red Velvet Curtains Opening on Page Load */}
+      <CurtainReveal />
+
+      {/* Traditional Temple & Floral Outline Border Frame */}
+      <RoyalBorderFrame />
 
       {/* Main Content Area */}
       <main className="main-invitation-content">
+        {/* Sticky Top Banthi Puvvula Thoranam */}
+        <div className="sticky-toran-header no-print">
+          <MangoToran />
+        </div>
+
         {/* 2. Invitation Section (Temple Arch, Ganesha, Family Names, Auspicious Note) */}
         <InvitationSection />
 

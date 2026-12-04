@@ -1,60 +1,39 @@
 import React from 'react';
-import { 
-  GaneshaMotif, 
-  KalashMotif, 
-  LotusMotif, 
-  DiyaMotif, 
-  TempleArch, 
-  OrnateCorner, 
-  RangoliDivider,
-  MangoToran
+import {
+  GaneshaMotif,
+  KalashMotif,
+  LotusMotif,
+  DiyaMotif,
+  TempleArch,
+  OrnateCorner,
+  RangoliDivider
 } from './motifs/TraditionalMotifs';
 import { invitationConfig } from '../config/invitationConfig';
 import { Sparkles, Calendar, Clock, MapPin } from 'lucide-react';
 
 export const InvitationSection = () => {
   return (
-    <section className="invitation-hero-section py-4 py-md-5 position-relative">
-      {/* Decorative top toran on the invitation header */}
-      <div className="w-100 mb-3">
-        <MangoToran />
-      </div>
-
+    <section className="invitation-hero-section pb-4 pb-md-5 pt-2 pt-md-3 position-relative">
       <div className="container-md">
         <div className="row justify-content-center">
           <div className="col-12 col-lg-10 col-xl-9">
-            {/* Grand Royal Card */}
-            <div className="royal-card royal-double-border p-3 p-sm-4 p-md-5 position-relative text-center">
-              <OrnateCorner position="top-left" />
-              <OrnateCorner position="top-right" />
-              <OrnateCorner position="bottom-left" />
-              <OrnateCorner position="bottom-right" />
+            {/* Seamless Royal Scroll Hero (Card-Free) */}
+            <div className="royal-scroll-container px-2 px-sm-4 px-md-5 py-3 position-relative text-center" data-reveal="up-to-bottom">
 
               {/* Temple Arch Framing */}
               <TempleArch>
-                {/* Sacred Purna Kalash with Coconut, Gold & Pearls at Top */}
-                <div className="text-center my-2 my-md-3">
+                {/* Top Lord Ganesha Illustration */}
+                <div className="text-center mt-1 mb-3">
                   <img
-                    src="/sacred-kalash.jpg"
-                    alt="Auspicious Griha Pravesham Kalash"
+                    src={`${import.meta.env.BASE_URL}ganesha-top.jpg`}
+                    alt="Sri Ganeshaya Namaha"
                     className="img-fluid mx-auto d-block"
                     style={{
-                      maxHeight: '210px',
-                      filter: 'drop-shadow(0 12px 28px rgba(197, 155, 39, 0.35))',
+                      maxHeight: '215px',
                       objectFit: 'contain',
-                      borderRadius: '12px'
+                      mixBlendMode: 'multiply'
                     }}
                   />
-                </div>
-
-                {/* Lord Ganesha Invocation */}
-                <div className="text-center mt-2 mb-3">
-                  <div className="d-flex justify-content-center align-items-center gap-3 mb-2">
-                    <DiyaMotif size={36} className="d-none d-sm-block" />
-                    <GaneshaMotif size={64} />
-                    <DiyaMotif size={36} className="d-none d-sm-block" />
-                  </div>
-                  
                   <div className="font-telugu text-maroon-royal fw-bold fs-4 mt-2">
                     {invitationConfig.sacred.ganeshaTelugu}
                   </div>
@@ -108,13 +87,10 @@ export const InvitationSection = () => {
                   {invitationConfig.sacred.invitationNote}
                 </p>
 
-                {/* Host Family Presentation Card */}
-                <div className="host-presentation-box p-3 p-md-4 rounded-4 my-4 mx-auto border border-warning-subtle" 
-                     style={{ 
-                       background: 'linear-gradient(180deg, #FFFFFF 0%, #FFFDF7 100%)',
-                       boxShadow: '0 8px 25px rgba(197, 155, 39, 0.12)',
-                       maxWidth: '620px'
-                     }}>
+                {/* Host Family Presentation Band (Card-Free Hairline) */}
+                <div className="royal-hairline-band py-4 px-3 my-4 mx-auto"
+                     data-reveal="right-to-bottom"
+                     style={{ maxWidth: '640px' }}>
                   <div className="font-script fs-3 text-gold-deep mb-1">
                     Warmly Hosted By
                   </div>
@@ -142,15 +118,13 @@ export const InvitationSection = () => {
                   </div>
                 </div>
 
-                {/* Auspicious Muhurtham Highlight Ribbon */}
-                <div className="row g-2 justify-content-center mt-3 text-start">
-                  <div className="col-12 col-md-5">
-                    <div className="p-3 rounded-3 bg-white border border-warning-subtle h-100 shadow-sm d-flex align-items-center gap-3">
-                      <div className="p-2 rounded-circle bg-warning bg-opacity-25 text-warning-emphasis">
-                        <Calendar size={24} className="text-maroon-royal" />
-                      </div>
+                {/* Auspicious Date & Muhurtham Hairline Strip */}
+                <div className="row g-0 justify-content-center mt-4 royal-date-strip mx-auto text-center text-md-start" style={{ maxWidth: '680px' }}>
+                  <div className="col-12 col-md-6 py-3 px-3" data-reveal="up-to-bottom" data-reveal-delay="1">
+                    <div className="d-flex align-items-center justify-content-center justify-content-md-start gap-3">
+                      <Calendar size={22} className="text-gold-deep flex-shrink-0" />
                       <div>
-                        <div className="small text-muted font-sans text-uppercase" style={{ fontSize: '0.72rem' }}>
+                        <div className="small text-muted font-sans text-uppercase" style={{ fontSize: '0.7rem', letterSpacing: '0.1em' }}>
                           Auspicious Date
                         </div>
                         <div className="font-royal fw-bold text-maroon-royal">
@@ -163,13 +137,11 @@ export const InvitationSection = () => {
                     </div>
                   </div>
 
-                  <div className="col-12 col-md-5">
-                    <div className="p-3 rounded-3 bg-white border border-warning-subtle h-100 shadow-sm d-flex align-items-center gap-3">
-                      <div className="p-2 rounded-circle bg-warning bg-opacity-25 text-warning-emphasis">
-                        <Clock size={24} className="text-maroon-royal" />
-                      </div>
+                  <div className="col-12 col-md-6 py-3 px-3 royal-date-divider" data-reveal="right-to-bottom" data-reveal-delay="2">
+                    <div className="d-flex align-items-center justify-content-center justify-content-md-start gap-3">
+                      <Clock size={22} className="text-gold-deep flex-shrink-0" />
                       <div>
-                        <div className="small text-muted font-sans text-uppercase" style={{ fontSize: '0.72rem' }}>
+                        <div className="small text-muted font-sans text-uppercase" style={{ fontSize: '0.7rem', letterSpacing: '0.1em' }}>
                           Auspicious Muhurtham
                         </div>
                         <div className="font-royal fw-bold text-maroon-royal">

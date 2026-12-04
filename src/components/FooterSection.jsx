@@ -20,7 +20,7 @@ export const FooterSection = ({ onShareClick, onPrintClick }) => {
         <MangoToran />
       </div>
 
-      <div className="container text-center pt-4">
+      <div className="container text-center pt-4" data-reveal="up-to-bottom">
         {/* Sacred Kalash & Diyas */}
         <div className="d-flex justify-content-center align-items-center gap-4 mb-3">
           <DiyaMotif size={42} />
@@ -109,7 +109,7 @@ export const FooterSection = ({ onShareClick, onPrintClick }) => {
           <div className="d-flex align-items-center justify-content-center gap-1">
             <span>Designed with</span>
             <Heart size={14} className="text-danger fill-danger" />
-            <span>for Pachipulusu Family Griha Pravesham • 2026</span>
+            <span>for Medapati Family Griha Pravesham • 2026</span>
           </div>
           <div className="mt-1 font-telugu" style={{ fontSize: '0.75rem' }}>
             ॥ శుభమస్తు • అవిఘ్నమస్తు • ఐశ్వర్యమస్తు ॥

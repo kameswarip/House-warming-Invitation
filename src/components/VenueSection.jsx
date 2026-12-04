@@ -36,28 +36,26 @@ export const VenueSection = () => {
     <section id="venue" className="venue-section py-5">
       <div className="container">
         {/* Section Title */}
-        <div className="text-center mb-4">
-          <div className="d-flex align-items-center justify-content-center gap-2 mb-2">
-            <LotusMotif size={24} />
-            <span className="font-royal text-gold-deep small fw-bold text-uppercase letter-spacing-2">
+        <div className="text-center mb-3" data-reveal="up-to-bottom">
+          <div className="d-flex align-items-center justify-content-center gap-2 mb-1">
+            <LotusMotif size={16} />
+            <span className="font-royal text-gold-deep fw-bold text-uppercase letter-spacing-2" style={{ fontSize: '0.7rem' }}>
               Ceremony Location
             </span>
-            <LotusMotif size={24} />
+            <LotusMotif size={16} />
           </div>
-          <h2 className="font-decorative text-maroon-royal fs-2 fs-md-1 fw-bold">
+          <h2 className="font-decorative text-maroon-royal fs-4 fw-bold mb-0">
             Venue & Directions
           </h2>
-          <h3 className="font-telugu text-gold-deep fs-5 mt-1">
+          <h3 className="font-telugu text-gold-deep mt-1 mb-0" style={{ fontSize: '0.9rem' }}>
             వేదిక వివరాలు & మార్గదర్శనం
           </h3>
         </div>
 
         <div className="row g-4 align-items-stretch justify-content-center">
-          {/* Address Information Card */}
-          <div className="col-12 col-lg-5">
-            <div className="royal-card h-100 p-4 p-md-5 d-flex flex-column justify-content-between position-relative">
-              <OrnateCorner position="top-left" />
-              <OrnateCorner position="top-right" />
+          {/* Address Information (Card-Free) */}
+          <div className="col-12 col-lg-5" data-reveal="up-to-bottom" data-reveal-delay="1">
+            <div className="h-100 py-3 px-2 px-md-3 d-flex flex-column justify-content-between position-relative">
 
               <div>
                 <div className="d-inline-flex p-3 rounded-circle bg-warning bg-opacity-25 text-warning-emphasis mb-3">
@@ -133,9 +131,9 @@ export const VenueSection = () => {
             </div>
           </div>
 
-          {/* Interactive Google Map Embed Card */}
-          <div className="col-12 col-lg-7">
-            <div className="royal-card h-100 p-2 p-md-3 position-relative overflow-hidden d-flex flex-column">
+          {/* Interactive Google Map Embed (Frameless) */}
+          <div className="col-12 col-lg-7" data-reveal="right-to-bottom" data-reveal-delay="2">
+            <div className="royal-map-frame h-100 position-relative d-flex flex-column bg-white">
               <div className="d-flex align-items-center justify-content-between p-2 px-3 bg-light rounded-top-3 border-bottom border-warning-subtle">
                 <span className="font-royal small fw-bold text-maroon-royal d-flex align-items-center gap-2">
                   <Compass size={16} className="text-gold-antique" />

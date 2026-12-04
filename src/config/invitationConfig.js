@@ -17,21 +17,21 @@ export const invitationConfig = {
 
   // Family & Hosts Details
   family: {
-    hosts: "Smt. Kameswari & Sri Venkata Ramana Murthy Pachipulusu",
-    hostsTelugu: "శ్రీమతి కామేశ్వరి & శ్రీ వేంకట రమణ మూర్తి పాచిపులుసు",
+    hosts: "Smt. Annapurna & Sri Uma Maheswarrao Medapati",
+    hostsTelugu: "శ్రీమతి అన్నపూర్ణ & శ్రీ ఉమామహేశ్వరరావు మేడపాటి",
     children: "Chi. Sai Anirudh & Chi. La. Sow. Vaishnavi",
-    elders: "Late Sri Pachipulusu Narayana Murthy & Smt. Annapurna Devi",
-    familySignature: "Pachipulusu Family, Near & Dear",
+    elders: "With the Sacred Blessings of Medapati Family Elders",
+    familySignature: "Medapati Family, Near & Dear",
   },
 
   // Event Date & Time (ISO format for live countdown and calendar sync)
   event: {
-    dateFormatted: "Sunday, 20th December 2026",
-    teluguTithi: "శుభకృత్ నామ సంవత్సరం - మార్గశిర శుద్ధ ఏకాదశి",
+    dateFormatted: "Sunday, 13th December 2026",
+    teluguTithi: "శ్రీ పరాభవ నామ సంవత్సరం • మార్గశిర శుద్ధ చవితి • శ్రవణ నక్షత్రం",
     auspiciousMuhurtham: "09:15 AM (Dhanur Lagnam)",
-    // Target time for live countdown timer (2026-12-20 at 09:15 IST)
-    targetCountdownDate: "2026-12-20T09:15:00+05:30",
-    calendarSummary: "Griha Pravesham Ceremony - Pachipulusu Family",
+    // Target time for live countdown timer (2026-12-13 at 09:15 IST)
+    targetCountdownDate: "2026-12-13T09:15:00+05:30",
+    calendarSummary: "Griha Pravesham Ceremony - Medapati Family",
     calendarDescription: "Join us for the auspicious Griha Pravesham (Housewarming) Ceremony and Lunch Feast at Sri Sai Nilayam.",
   },
 
@@ -103,14 +103,14 @@ export const invitationConfig = {
 
   // RSVP Contacts & WhatsApp Integration
   rsvp: {
-    deadline: "15th December 2026",
+    deadline: "10th December 2026",
     primaryContact: {
-      name: "Sri Venkata Ramana",
+      name: "Sri Uma Maheswarrao",
       phone: "+91 98765 43210",
       whatsappNumber: "919876543210", // format without + or spaces for wa.me
     },
     secondaryContact: {
-      name: "Smt. Kameswari",
+      name: "Smt. Annapurna",
       phone: "+91 91234 56789",
       whatsappNumber: "919123456789",
     },
@@ -125,8 +125,8 @@ export const invitationConfig = {
 
   // Share & Footer details
   share: {
-    title: "Griha Pravesham Invitation - Pachipulusu Family",
-    text: "🌸 *Griha Pravesham Invitation* 🌸\n\nWith the divine blessings of the Almighty, we warmly invite you and your family to our new home's Housewarming Ceremony on Sunday, 20th December 2026.\n\n📍 *Venue:* Sri Sai Nilayam, Villa #42, Royal Palms Enclave, Hyderabad.\n\nKindly view our digital invitation card here:",
+    title: "Griha Pravesham Invitation - Medapati Family",
+    text: "🌸 *Griha Pravesham Invitation* 🌸\n\nWith the divine blessings of the Almighty, we warmly invite you and your family to our new home's Housewarming Ceremony on Sunday, 13th December 2026.\n\n📍 *Venue:* Sri Sai Nilayam, Villa #42, Royal Palms Enclave, Hyderabad.\n\nKindly view our digital invitation card here:",
   },
 
   footer: {

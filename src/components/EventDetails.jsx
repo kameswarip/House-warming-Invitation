@@ -30,9 +30,9 @@ export const EventDetails = () => {
 
   // Generate real working Google Calendar link
   const createGoogleCalendarUrl = () => {
-    // 2026-12-20 from 06:30 AM to 03:00 PM IST (01:00 UTC to 09:30 UTC)
-    const startDate = "20261220T010000Z";
-    const endDate = "20261220T093000Z";
+    // 2026-12-13 from 06:30 AM to 03:00 PM IST (01:00 UTC to 09:30 UTC)
+    const startDate = "20261213T010000Z";
+    const endDate = "20261213T093000Z";
     const title = encodeURIComponent(invitationConfig.event.calendarSummary);
     const details = encodeURIComponent(
       `${invitationConfig.event.calendarDescription}\n\nHost: ${invitationConfig.family.hosts}\nVenue: ${invitationConfig.venue.fullAddress}`
@@ -50,8 +50,8 @@ export const EventDetails = () => {
       "BEGIN:VEVENT",
       "UID:" + Date.now() + "@grihapravesham.invitation",
       "DTSTAMP:20261129T000000Z",
-      "DTSTART:20261220T010000Z",
-      "DTEND:20261220T093000Z",
+      "DTSTART:20261213T010000Z",
+      "DTEND:20261213T093000Z",
       `SUMMARY:${invitationConfig.event.calendarSummary}`,
       `DESCRIPTION:${invitationConfig.event.calendarDescription} \\nHosted by: ${invitationConfig.family.hosts}`,
       `LOCATION:${invitationConfig.venue.fullAddress}`,
@@ -73,7 +73,7 @@ export const EventDetails = () => {
     <section id="rituals" className="event-details-section py-5">
       <div className="container">
         {/* Section Heading */}
-        <div className="text-center mb-4">
+        <div className="text-center mb-4" data-reveal="up-to-bottom">
           <div className="d-flex align-items-center justify-content-center gap-2 mb-2">
             <LotusMotif size={24} />
             <span className="font-royal text-gold-deep small fw-bold text-uppercase letter-spacing-2">
@@ -114,74 +114,50 @@ export const EventDetails = () => {
           </div>
         </div>
 
-        {/* Program Timeline Grid */}
-        <div className="row g-4 justify-content-center">
+        {/* Sacred Vertical Rituals Timeline (Card-Free) */}
+        <div className="sacred-timeline">
           {invitationConfig.rituals.map((ritual, index) => (
-            <div key={index} className="col-12 col-md-6 col-lg-4">
-              <div
-                className={`royal-card h-100 p-4 position-relative ${
-                  ritual.isMuhurtham
-                    ? 'border-warning shadow-lg bg-light'
-                    : ritual.isFeast
-                    ? 'border-success-subtle'
-                    : ''
-                }`}
-                style={{
-                  borderWidth: ritual.isMuhurtham ? '2px' : '1px',
-                }}
-              >
-                {ritual.isMuhurtham && (
-                  <div
-                    className="position-absolute top-0 end-0 m-2 px-2 py-1 rounded-pill bg-danger text-white font-royal fw-bold text-uppercase"
-                    style={{ fontSize: '0.68rem', letterSpacing: '0.05em' }}
-                  >
-                    ★ Main Muhurtham
-                  </div>
-                )}
-
-                {ritual.isFeast && (
-                  <div
-                    className="position-absolute top-0 end-0 m-2 px-2 py-1 rounded-pill bg-success text-white font-royal fw-bold text-uppercase"
-                    style={{ fontSize: '0.68rem', letterSpacing: '0.05em' }}
-                  >
-                    ★ Maha Prasadam
-                  </div>
-                )}
-
-                {/* Time Badge */}
-                <div className="d-flex align-items-center gap-2 mb-3">
-                  <div className="p-2 rounded-circle bg-warning bg-opacity-25 d-flex align-items-center justify-content-center">
-                    {getRitualIcon(ritual.icon)}
-                  </div>
-                  <div>
-                    <span className="font-royal fw-bold fs-6 text-maroon-royal d-block">
-                      {ritual.time}
-                    </span>
-                    <span className="small text-muted font-sans" style={{ fontSize: '0.72rem' }}>
-                      Auspicious Window
-                    </span>
-                  </div>
-                </div>
-
-                {/* Titles */}
-                <h4 className="font-royal fw-bold text-maroon-dark fs-5 mb-1">
-                  {ritual.title}
-                </h4>
-                <div className="font-telugu text-gold-deep small fw-semibold mb-2">
-                  {ritual.teluguTitle}
-                </div>
-
-                {/* Description */}
-                <p className="font-sans text-muted small mb-0" style={{ lineHeight: '1.5' }}>
-                  {ritual.description}
-                </p>
+            <div
+              key={index}
+              className={`sacred-timeline-item ${ritual.isMuhurtham ? 'is-muhurtham' : ''}`}
+              data-reveal={index % 2 === 0 ? 'up-to-bottom' : 'right-to-bottom'}
+              data-reveal-delay={(index % 3) + 1}
+            >
+              <div className="sacred-timeline-node">
+                {getRitualIcon(ritual.icon)}
               </div>
+
+              <div className="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-1">
+                <span className="font-royal fw-bold text-maroon-royal" style={{ fontSize: '0.95rem', letterSpacing: '0.04em' }}>
+                  {ritual.time}
+                </span>
+                {ritual.isMuhurtham && (
+                  <span className="font-royal fw-bold text-uppercase text-danger" style={{ fontSize: '0.72rem', letterSpacing: '0.08em' }}>
+                    ★ Main Muhurtham
+                  </span>
+                )}
+                {ritual.isFeast && (
+                  <span className="font-royal fw-bold text-uppercase text-success" style={{ fontSize: '0.72rem', letterSpacing: '0.08em' }}>
+                    ★ Maha Prasadam
+                  </span>
+                )}
+              </div>
+
+              <h4 className="font-royal fw-bold text-maroon-dark fs-5 mb-1">
+                {ritual.title}
+              </h4>
+              <div className="font-telugu text-gold-deep small fw-semibold mb-2">
+                {ritual.teluguTitle}
+              </div>
+              <p className="font-sans text-muted small mb-0" style={{ lineHeight: '1.6' }}>
+                {ritual.description}
+              </p>
             </div>
           ))}
         </div>
 
-        {/* Traditional Lunch Feast Highlight */}
-        <div className="mt-5 p-4 rounded-4 royal-card border border-warning text-center mx-auto" style={{ maxWidth: '750px' }}>
+        {/* Traditional Lunch Feast Highlight (Hairline Band) */}
+        <div className="mt-5 py-4 px-3 royal-hairline-band text-center mx-auto" style={{ maxWidth: '750px' }} data-reveal="up-to-bottom">
           <div className="d-flex justify-content-center mb-2">
             <Utensils size={32} className="text-gold-antique" />
           </div>

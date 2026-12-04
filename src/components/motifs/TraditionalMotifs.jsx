@@ -182,80 +182,184 @@ export const KalashMotif = ({ className = "w-14 h-14", size = 56 }) => (
 
 /**
  * Traditional Mango Leaves and Marigold Toran
- * Auspicious doorway hanging banner
+/**
+ * Traditional Banthi Puvvula Thoranam (Marigold & Mango Leaf Garland)
+ * Auspicious doorway hanging banner with realistic layered marigold flowers & mango leaves
  */
-export const MangoToran = ({ className = "w-full" }) => (
-  <div className={`mango-toran-container overflow-hidden w-100 ${className}`}>
-    <svg
-      viewBox="0 0 1200 70"
-      preserveAspectRatio="none"
-      className="w-100 d-block"
-      height="60"
-      xmlns="http://www.w3.org/2000/svg"
-    >
-      <defs>
-        <linearGradient id="toranLeaf" x1="0%" y1="0%" x2="0%" y2="100%">
-          <stop offset="0%" stopColor="#48BB78" />
-          <stop offset="70%" stopColor="#22543D" />
-        </linearGradient>
-        <radialGradient id="marigoldYellow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#FEFCBF" />
-          <stop offset="50%" stopColor="#ECC94B" />
-          <stop offset="100%" stopColor="#D69E2E" />
-        </radialGradient>
-        <radialGradient id="marigoldOrange" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#FEEBC8" />
-          <stop offset="60%" stopColor="#DD6B20" />
-          <stop offset="100%" stopColor="#9C4221" />
-        </radialGradient>
-      </defs>
+const MarigoldFlower = ({ cx, cy, r = 13, variant = 'orange' }) => {
+  const isOrange = variant === 'orange';
+  const outerGrad = isOrange ? 'url(#banthiOrangeOuter)' : 'url(#banthiYellowOuter)';
+  const innerGrad = isOrange ? 'url(#banthiOrangeInner)' : 'url(#banthiYellowInner)';
+  const centerColor = isOrange ? '#B83200' : '#D97706';
 
-      {/* Main Hanging Sacred Thread */}
+  return (
+    <g transform={`translate(${cx}, ${cy})`}>
+      {/* Outer ruffled marigold petals (12 petals) */}
+      {Array.from({ length: 12 }).map((_, idx) => (
+        <ellipse
+          key={`o-${idx}`}
+          cx="0"
+          cy={-r * 0.56}
+          rx={r * 0.28}
+          ry={r * 0.48}
+          fill={outerGrad}
+          transform={`rotate(${idx * 30})`}
+        />
+      ))}
+      {/* Middle dense ruffled petals (10 petals offset) */}
+      {Array.from({ length: 10 }).map((_, idx) => (
+        <ellipse
+          key={`m-${idx}`}
+          cx="0"
+          cy={-r * 0.36}
+          rx={r * 0.24}
+          ry={r * 0.38}
+          fill={innerGrad}
+          transform={`rotate(${idx * 36 + 18})`}
+        />
+      ))}
+      {/* Inner tight floret crown */}
+      <circle cx="0" cy="0" r={r * 0.36} fill={innerGrad} />
+      <circle cx="0" cy="0" r={r * 0.18} fill={centerColor} opacity="0.85" />
+    </g>
+  );
+};
+
+const MangoLeafPair = ({ x, y, scale = 1 }) => (
+  <g transform={`translate(${x}, ${y}) scale(${scale})`}>
+    {/* Left tilted mango leaf */}
+    <g transform="rotate(-14)">
       <path
-        d="M0,8 Q300,16 600,8 Q900,16 1200,8"
-        fill="none"
-        stroke="#B7791F"
-        strokeWidth="3"
-        strokeDasharray="4 2"
+        d="M0,0 C-8,12 -10,32 0,48 C10,32 8,12 0,0 Z"
+        fill="url(#toranLeafDark)"
+        stroke="#163B22"
+        strokeWidth="0.6"
       />
-
-      {/* Repeating Mango Leaves and Marigold Flowers across width */}
-      {[...Array(24)].map((_, i) => {
-        const x = i * 50 + 25;
-        const isOrange = i % 2 === 0;
-        return (
-          <g key={i} transform={`translate(${x}, 8)`}>
-            {/* Hanging Mango Leaf (Mavila Aaku) */}
-            <path
-              d="M0,0 C-10,12 -12,32 0,48 C12,32 10,12 0,0 Z"
-              fill="url(#toranLeaf)"
-              stroke="#1C4532"
-              strokeWidth="0.8"
-            />
-            {/* Center leaf vein */}
-            <line x1="0" y1="2" x2="0" y2="44" stroke="#68D391" strokeWidth="0.8" opacity="0.7" />
-
-            {/* Marigold Blossom tied at the top */}
-            <circle
-              cx="0"
-              cy="3"
-              r="7"
-              fill={isOrange ? "url(#marigoldOrange)" : "url(#marigoldYellow)"}
-              stroke="#7B341E"
-              strokeWidth="0.5"
-            />
-            <circle
-              cx="0"
-              cy="3"
-              r="3.5"
-              fill={isOrange ? "#C05621" : "#D69E2E"}
-            />
-          </g>
-        );
-      })}
-    </svg>
-  </div>
+      <path d="M0,2 Q0,24 0,45" stroke="#81C784" strokeWidth="0.8" opacity="0.7" fill="none" />
+    </g>
+    {/* Right tilted mango leaf */}
+    <g transform="rotate(14)">
+      <path
+        d="M0,0 C-8,12 -10,32 0,48 C10,32 8,12 0,0 Z"
+        fill="url(#toranLeafBright)"
+        stroke="#1B4D2B"
+        strokeWidth="0.6"
+      />
+      <path d="M0,2 Q0,24 0,45" stroke="#A5D6A7" strokeWidth="0.8" opacity="0.7" fill="none" />
+    </g>
+  </g>
 );
+
+export const MangoToran = ({ className = "w-full" }) => {
+  const swagCount = 6;
+  const swagWidth = 1200 / swagCount; // 200 per swag
+
+  return (
+    <div className={`mango-toran-container overflow-hidden w-100 ${className}`}>
+      <svg
+        viewBox="0 0 1200 108"
+        preserveAspectRatio="xMidYMin slice"
+        className="w-100 d-block"
+        style={{ height: 'auto', minHeight: '68px', maxHeight: '105px' }}
+        xmlns="http://www.w3.org/2000/svg"
+        aria-label="Traditional Banthi Puvvula Thoranam"
+      >
+        <defs>
+          <linearGradient id="toranLeafDark" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#43A047" />
+            <stop offset="55%" stopColor="#2E7D32" />
+            <stop offset="100%" stopColor="#1B5E20" />
+          </linearGradient>
+          <linearGradient id="toranLeafBright" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#66BB6A" />
+            <stop offset="55%" stopColor="#388E3C" />
+            <stop offset="100%" stopColor="#1B5E20" />
+          </linearGradient>
+          <radialGradient id="banthiOrangeOuter" cx="50%" cy="45%" r="55%">
+            <stop offset="0%" stopColor="#FF9E00" />
+            <stop offset="65%" stopColor="#F4511E" />
+            <stop offset="100%" stopColor="#BF360C" />
+          </radialGradient>
+          <radialGradient id="banthiOrangeInner" cx="50%" cy="45%" r="55%">
+            <stop offset="0%" stopColor="#FFD180" />
+            <stop offset="55%" stopColor="#FF6D00" />
+            <stop offset="100%" stopColor="#D84315" />
+          </radialGradient>
+          <radialGradient id="banthiYellowOuter" cx="50%" cy="45%" r="55%">
+            <stop offset="0%" stopColor="#FFF176" />
+            <stop offset="65%" stopColor="#FFB300" />
+            <stop offset="100%" stopColor="#E65100" />
+          </radialGradient>
+          <radialGradient id="banthiYellowInner" cx="50%" cy="45%" r="55%">
+            <stop offset="0%" stopColor="#FFFDE7" />
+            <stop offset="55%" stopColor="#FDD835" />
+            <stop offset="100%" stopColor="#F57F17" />
+          </radialGradient>
+          <filter id="thoranShadow" x="-10%" y="-10%" width="120%" height="130%">
+            <feDropShadow dx="0" dy="2" stdDeviation="2" floodColor="#4A2500" floodOpacity="0.28" />
+          </filter>
+        </defs>
+
+        <g filter="url(#thoranShadow)">
+          {/* Top Green & Gold String */}
+          <line x1="0" y1="6" x2="1200" y2="6" stroke="#2E7D32" strokeWidth="3.5" />
+
+          {/* 6 Festive Banthi Puvvula Swags across the width */}
+          {Array.from({ length: swagCount }).map((_, sIdx) => {
+            const startX = sIdx * swagWidth;
+            const steps = 11; // 11 densely packed flowers along each swag curve
+
+            return (
+              <g key={`swag-${sIdx}`}>
+                {/* Mango leaves tucked along the swag */}
+                {[0.18, 0.38, 0.5, 0.62, 0.82].map((t, lIdx) => {
+                  const lx = startX + t * swagWidth;
+                  const ly = 12 + Math.sin(t * Math.PI) * 36;
+                  return <MangoLeafPair key={`leaf-${lIdx}`} x={lx} y={ly} scale={0.92} />;
+                })}
+
+                {/* Densely strung Marigold (Banthi) Flowers along parabolic swag */}
+                {Array.from({ length: steps }).map((__, fIdx) => {
+                  const t = (fIdx + 0.5) / steps;
+                  const fx = startX + t * swagWidth;
+                  const fy = 12 + Math.sin(t * Math.PI) * 38;
+                  // Classic alternating yellow & orange pattern
+                  const variant = (fIdx + sIdx) % 3 === 0 ? 'orange' : 'yellow';
+                  const r = t > 0.35 && t < 0.65 ? 14 : 12.5;
+                  return (
+                    <MarigoldFlower
+                      key={`fl-${fIdx}`}
+                      cx={fx}
+                      cy={fy}
+                      r={r}
+                      variant={variant}
+                    />
+                  );
+                })}
+              </g>
+            );
+          })}
+
+          {/* Vertical Marigold & Mango Leaf Drops (Kuchulu) at Swag Tie Points */}
+          {Array.from({ length: swagCount + 1 }).map((_, kIdx) => {
+            const kx = kIdx * swagWidth;
+            return (
+              <g key={`drop-${kIdx}`}>
+                <MangoLeafPair x={kx} y={14} scale={1.05} />
+                <MarigoldFlower cx={kx} cy={14} r={14} variant="orange" />
+                <MarigoldFlower cx={kx} cy={36} r={12.5} variant="yellow" />
+                <MarigoldFlower cx={kx} cy={56} r={11.5} variant="orange" />
+                {/* Red Kumkum/Rosebud tassel at tip */}
+                <circle cx={kx} cy={71} r={4.5} fill="#C62828" />
+                <path d={`M${kx - 4},74 Q${kx},86 ${kx + 4},74 Z`} fill="#E53935" />
+              </g>
+            );
+          })}
+        </g>
+      </svg>
+    </div>
+  );
+};
 
 /**
  * Traditional Glowing Brass Diya (Oil Lamp)

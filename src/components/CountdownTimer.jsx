@@ -61,7 +61,7 @@ export const CountdownTimer = () => {
       <div className="container">
         <div className="row justify-content-center">
           <div className="col-12 col-md-10 col-lg-8">
-            <div className="royal-card p-4 p-md-5 text-center position-relative">
+            <div className="py-3 px-2 text-center position-relative" data-reveal="right-to-bottom">
               {/* Header */}
               <div className="d-flex align-items-center justify-content-center gap-2 mb-2">
                 <Sparkles size={18} className="text-gold-antique" />
@@ -79,7 +79,7 @@ export const CountdownTimer = () => {
               </p>
 
               {timeLeft.isCompleted ? (
-                <div className="p-4 rounded-4 bg-light border border-warning shadow-sm my-3">
+                <div className="py-4 royal-hairline-band my-3">
                   <LotusMotif size={44} className="mb-2" />
                   <h4 className="font-decorative text-maroon-royal fw-bold">
                     The Sacred Griha Pravesham is Here!
@@ -89,16 +89,16 @@ export const CountdownTimer = () => {
                   </p>
                 </div>
               ) : (
-                <div className="d-flex justify-content-center align-items-center gap-2 gap-sm-3 gap-md-4 flex-wrap my-3">
+                <div className="countdown-minimal-row my-3">
                   {timeUnits.map((unit, index) => (
-                    <div key={index} className="countdown-box flex-grow-1" style={{ maxWidth: '110px' }}>
+                    <div key={index} className="countdown-minimal-cell">
                       <div className="countdown-num font-decorative gold-text-metallic fs-2 fs-md-1 fw-bold line-height-1">
                         {String(unit.value).padStart(2, '0')}
                       </div>
-                      <div className="font-royal text-maroon-royal fw-bold small text-uppercase mt-1" style={{ fontSize: '0.75rem' }}>
+                      <div className="font-royal text-maroon-royal fw-bold small text-uppercase mt-1" style={{ fontSize: '0.72rem', letterSpacing: '0.08em' }}>
                         {unit.label}
                       </div>
-                      <div className="font-telugu text-muted small" style={{ fontSize: '0.7rem' }}>
+                      <div className="font-telugu text-muted small" style={{ fontSize: '0.68rem' }}>
                         {unit.telugu}
                       </div>
                     </div>
