@@ -1,11 +1,8 @@
 import React from 'react';
 import {
-  GaneshaMotif,
   KalashMotif,
   LotusMotif,
   DiyaMotif,
-  TempleArch,
-  OrnateCorner,
   RangoliDivider
 } from './motifs/TraditionalMotifs';
 import { invitationConfig } from '../config/invitationConfig';
@@ -19,9 +16,6 @@ export const InvitationSection = () => {
           <div className="col-12 col-lg-10 col-xl-9">
             {/* Seamless Royal Scroll Hero (Card-Free) */}
             <div className="royal-scroll-container px-2 px-sm-4 px-md-5 py-3 position-relative text-center" data-reveal="up-to-bottom">
-
-              {/* Temple Arch Framing */}
-              <TempleArch>
                 {/* Top Lord Ganesha Illustration */}
                 <div className="text-center mt-1 mb-3">
                   <img
@@ -167,7 +161,6 @@ export const InvitationSection = () => {
                   </div>
                   <DiyaMotif size={40} />
                 </div>
-              </TempleArch>
             </div>
           </div>
         </div>
