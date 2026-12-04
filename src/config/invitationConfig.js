@@ -19,7 +19,7 @@ export const invitationConfig = {
   family: {
     hosts: "Smt. Annapurna & Sri Uma Maheswarrao Medapati",
     hostsTelugu: "శ్రీమతి అన్నపూర్ణ & శ్రీ ఉమామహేశ్వరరావు మేడపాటి",
-    children: "Chi. Sai Anirudh & Chi. La. Sow. Vaishnavi",
+    children: "Anil Kumar & Saranya",
     elders: "With the Sacred Blessings of Medapati Family Elders",
     familySignature: "Medapati Family, Near & Dear",
   },
@@ -27,10 +27,10 @@ export const invitationConfig = {
   // Event Date & Time (ISO format for live countdown and calendar sync)
   event: {
     dateFormatted: "Sunday, 13th December 2026",
-    teluguTithi: "శ్రీ పరాభవ నామ సంవత్సరం • మార్గశిర శుద్ధ చవితి • శ్రవణ నక్షత్రం",
-    auspiciousMuhurtham: "09:15 AM (Dhanur Lagnam)",
-    // Target time for live countdown timer (2026-12-13 at 09:15 IST)
-    targetCountdownDate: "2026-12-13T09:15:00+05:30",
+    teluguTithi: "శ్రీ పరాభవ నామ సంవత్సరం • మార్గశిర శుద్ధ చతుర్థి • శ్రవణ నక్షత్రం",
+    auspiciousMuhurtham: "08:08 AM (ఉదయం 08:08 ని||లకు)",
+    // Target time for live countdown timer (2026-12-13 at 08:08 IST)
+    targetCountdownDate: "2026-12-13T08:08:00+05:30",
     calendarSummary: "Griha Pravesham Ceremony - Medapati Family",
     calendarDescription: "Join us for the auspicious Griha Pravesham (Housewarming) Ceremony and Lunch Feast at Sri Sai Nilayam.",
   },
@@ -38,36 +38,36 @@ export const invitationConfig = {
   // Detailed Rituals Schedule
   rituals: [
     {
-      time: "06:30 AM",
+      time: "06:00 AM",
       title: "Ganapathi Pooja & Punyahavachanam",
       teluguTitle: "గణపతి పూజ & పుణ్యాహవాచనం",
       description: "Invocation of Lord Ganesha to remove all obstacles and sanctification of the new home with sacred waters.",
       icon: "sun",
     },
     {
-      time: "07:30 AM",
+      time: "06:45 AM",
       title: "Go Pooja & Ksheera Abhishekam (Milk Boiling)",
       teluguTitle: "గో పూజ & క్షీరాభిషేకం (పాలు పొంగించడం)",
       description: "Auspicious sacred cow worship followed by traditional boiling of milk until it overflows, signifying infinite abundance.",
       icon: "sparkles",
     },
     {
-      time: "08:30 AM",
+      time: "07:20 AM",
       title: "Vastu Homam & Navagraha Homam",
       teluguTitle: "వాస్తు హోమం & నవగ్రహ హోమం",
       description: "Purification fire sacrifices to balance the five primordial elements and invoke blessings from the nine celestial planets.",
       icon: "flame",
     },
     {
-      time: "09:15 AM",
+      time: "08:08 AM",
       title: "Griha Pravesham & Maha Mangala Harathi",
       teluguTitle: "శుభ గృహప్రవేశం & మహా మంగళ హారతి",
-      description: "Auspicious royal first entry into the threshold with the sacred Kalash during Dhanur Lagnam Muhurtham.",
+      description: "Auspicious royal first entry into the threshold with the sacred Kalash during the 08:08 AM Subha Muhurtham.",
       icon: "crown",
       isMuhurtham: true,
     },
     {
-      time: "10:30 AM",
+      time: "09:30 AM",
       title: "Sri Satyanarayana Swamy Vratham",
       teluguTitle: "శ్రీ సత్యనారాయణ స్వామి వ్రతం",
       description: "Divine worship and recitation of sacred katha for enduring family harmony, bliss, and protection.",

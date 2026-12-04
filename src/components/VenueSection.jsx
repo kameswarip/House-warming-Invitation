@@ -34,7 +34,7 @@ export const VenueSection = () => {
 
   return (
     <section id="venue" className="venue-section py-5">
-      <div className="container">
+      <div className="container" style={{ maxWidth: '820px' }}>
         {/* Section Title */}
         <div className="text-center mb-3" data-reveal="up-to-bottom">
           <div className="d-flex align-items-center justify-content-center gap-2 mb-1">

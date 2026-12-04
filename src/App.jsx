@@ -7,7 +7,6 @@ import { InvitationSection } from './components/InvitationSection';
 import { CountdownTimer } from './components/CountdownTimer';
 import { EventDetails } from './components/EventDetails';
 import { VenueSection } from './components/VenueSection';
-import { RsvpSection } from './components/RsvpSection';
 import { FooterSection } from './components/FooterSection';
 import { ShareModal } from './components/ShareModal';
 import { PdfExportModal } from './components/PdfExportModal';
@@ -109,9 +108,6 @@ export function App() {
 
         {/* 4. Venue & Google Maps Integration */}
         <VenueSection />
-
-        {/* 6. RSVP with WhatsApp Integration & Blessings */}
-        <RsvpSection />
       </main>
 
       {/* 7. Footer with Family Blessings, Sign-off, Share & Print */}
