@@ -57,11 +57,11 @@ export const CountdownTimer = () => {
   ];
 
   return (
-    <section className="countdown-section py-4 py-md-5">
+    <section className="countdown-section py-2">
       <div className="container">
         <div className="row justify-content-center">
           <div className="col-12 col-md-10 col-lg-8">
-            <div className="py-3 px-2 text-center position-relative" data-reveal="right-to-bottom">
+            <div className="py-2 px-2 text-center position-relative" data-reveal="right-to-bottom">
               {/* Header */}
               <div className="d-flex align-items-center justify-content-center gap-2 mb-2">
                 <Sparkles size={18} className="text-gold-antique" />
@@ -74,12 +74,12 @@ export const CountdownTimer = () => {
               <h3 className="font-decorative text-maroon-royal fs-3 fs-md-2 mb-1">
                 Auspicious Muhurtham
               </h3>
-              <p className="font-telugu text-muted small mb-4">
+              <p className="font-telugu text-muted small mb-2">
                 {invitationConfig.event.teluguTithi} • {invitationConfig.event.auspiciousMuhurtham}
               </p>
 
               {timeLeft.isCompleted ? (
-                <div className="py-4 royal-hairline-band my-3">
+                <div className="py-3 royal-hairline-band my-2">
                   <LotusMotif size={44} className="mb-2" />
                   <h4 className="font-decorative text-maroon-royal fw-bold">
                     The Sacred Griha Pravesham is Here!
@@ -89,16 +89,16 @@ export const CountdownTimer = () => {
                   </p>
                 </div>
               ) : (
-                <div className="countdown-minimal-row my-3">
+                <div className="countdown-minimal-row my-2">
                   {timeUnits.map((unit, index) => (
                     <div key={index} className="countdown-minimal-cell">
                       <div className="countdown-num font-decorative gold-text-metallic fs-2 fs-md-1 fw-bold line-height-1">
                         {String(unit.value).padStart(2, '0')}
                       </div>
-                      <div className="font-royal text-maroon-royal fw-bold small text-uppercase mt-1" style={{ fontSize: '0.72rem', letterSpacing: '0.08em' }}>
+                      <div className="countdown-label font-royal text-maroon-royal fw-bold text-uppercase mt-1">
                         {unit.label}
                       </div>
-                      <div className="font-telugu text-muted small" style={{ fontSize: '0.68rem' }}>
+                      <div className="countdown-telugu-label font-telugu text-muted">
                         {unit.telugu}
                       </div>
                     </div>
@@ -106,7 +106,7 @@ export const CountdownTimer = () => {
                 </div>
               )}
 
-              <div className="mt-4 pt-2">
+              <div className="mt-2 pt-1">
                 <span className="font-script fs-4 text-gold-antique">
                   We eagerly await your gracious arrival!
                 </span>

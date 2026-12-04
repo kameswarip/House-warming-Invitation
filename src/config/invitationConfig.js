@@ -86,18 +86,18 @@ export const invitationConfig = {
   // Venue & Location
   venue: {
     homeName: "Sri Sai Nilayam (శ్రీ సాయి నిలయం)",
-    plotDetails: "Villa #42, Royal Palms Enclave",
-    street: "Near Sri Venkateswara Swamy Temple Road",
-    landmark: "Opposite Oakridge International Boulevard, Gachibowli Extension",
-    city: "Hyderabad",
-    state: "Telangana",
-    pincode: "500075",
-    fullAddress: "Villa #42, Royal Palms Enclave, Near Venkateswara Swamy Temple, Gachibowli Extension, Hyderabad, Telangana - 500075",
-    googleMapsUrl: "https://maps.google.com/?q=Villa+42+Royal+Palms+Enclave+Hyderabad+500075",
-    googleMapsEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.495048261314!2d78.3489!3d17.4190!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDI1JzA4LjQiTiA3OMKwMjAnNTYuMCJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin",
+    plotDetails: "Medapati Residency",
+    street: "Main Road, Anakapalli",
+    landmark: "Near Sri Nookambika Ammavari Temple Road",
+    city: "Anakapalli",
+    state: "Andhra Pradesh",
+    pincode: "531001",
+    fullAddress: "Medapati Residency, Near Sri Nookambika Ammavari Temple Road, Anakapalli, Andhra Pradesh - 531001",
+    googleMapsUrl: "https://maps.google.com/?q=Anakapalli,Andhra+Pradesh+531001",
+    googleMapsEmbedUrl: "https://maps.google.com/maps?q=Anakapalli,Andhra+Pradesh&hl=en&z=14&output=embed",
     coordinates: {
-      lat: 17.4190,
-      lng: 78.3489,
+      lat: 17.6896,
+      lng: 83.0024,
     },
   },
 
@@ -126,7 +126,7 @@ export const invitationConfig = {
   // Share & Footer details
   share: {
     title: "Griha Pravesham Invitation - Medapati Family",
-    text: "🌸 *Griha Pravesham Invitation* 🌸\n\nWith the divine blessings of the Almighty, we warmly invite you and your family to our new home's Housewarming Ceremony on Sunday, 13th December 2026.\n\n📍 *Venue:* Sri Sai Nilayam, Villa #42, Royal Palms Enclave, Hyderabad.\n\nKindly view our digital invitation card here:",
+    text: "🌸 *Griha Pravesham Invitation* 🌸\n\nWith the divine blessings of the Almighty, we warmly invite you and your family to our new home's Housewarming Ceremony on Sunday, 13th December 2026.\n\n📍 *Venue:* Sri Sai Nilayam, Anakapalli, Andhra Pradesh.\n\nKindly view our digital invitation card here:",
   },
 
   footer: {

@@ -686,7 +686,7 @@ body {
   margin: 0 auto;
   border-top: 1px solid rgba(197, 155, 39, 0.35);
   border-bottom: 1px solid rgba(197, 155, 39, 0.35);
-  padding: 1.25rem 0;
+  padding: 0.75rem 0;
   background: linear-gradient(
     90deg,
     transparent,
@@ -699,6 +699,15 @@ body {
 .countdown-minimal-cell {
   position: relative;
   padding: 0.25rem 0.5rem;
+}
+
+.countdown-label {
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+}
+
+.countdown-telugu-label {
+  font-size: 0.68rem;
 }
 
 .countdown-minimal-cell:not(:last-child)::after {
@@ -737,7 +746,7 @@ body {
 
 .sacred-timeline-item {
   position: relative;
-  padding: 1.25rem 0 1.5rem 0.5rem;
+  padding: 0.85rem 0 0.95rem 0.5rem;
   border-bottom: 1px solid rgba(197, 155, 39, 0.2);
 }
 
@@ -748,7 +757,7 @@ body {
 .sacred-timeline-node {
   position: absolute;
   left: -2.25rem;
-  top: 1.4rem;
+  top: 0.95rem;
   width: 28px;
   height: 28px;
   border-radius: 50%;
@@ -949,26 +958,76 @@ body {
   }
 }
 
+@media (max-width: 1199px) and (min-width: 768px) {
+  .main-invitation-content > section,
+  .footer-section {
+    padding-left: 90px;
+    padding-right: 90px;
+  }
+}
+
 @media (max-width: 767px) {
+  .main-invitation-content > section {
+    padding-left: 44px;
+    padding-right: 44px;
+  }
+
+  .footer-section {
+    padding-left: 44px;
+    padding-right: 44px;
+    padding-bottom: 4.5rem !important;
+  }
+
   .border-hanging-cluster {
-    width: 120px;
+    width: 96px;
   }
 
   .border-pillar {
-    width: 68px;
+    width: 46px;
     opacity: 0.92;
   }
 
   .border-standing-lamp {
-    width: 52px;
+    width: 38px;
   }
 
   .border-lamp-left {
-    left: 16px;
+    left: 10px;
   }
 
   .border-lamp-right {
-    right: 16px;
+    right: 10px;
+  }
+
+  .countdown-minimal-row {
+    padding: 0.6rem 0;
+  }
+
+  .countdown-minimal-cell {
+    padding: 0.2rem 0.15rem;
+  }
+
+  .countdown-label {
+    font-size: 0.56rem;
+    letter-spacing: 0.02em;
+  }
+
+  .countdown-telugu-label {
+    font-size: 0.6rem;
+  }
+
+  .sacred-timeline {
+    padding-left: 1.75rem;
+  }
+
+  .sacred-timeline::before {
+    left: 10px;
+  }
+
+  .sacred-timeline-node {
+    left: -1.75rem;
+    width: 22px;
+    height: 22px;
   }
 }
 

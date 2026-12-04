@@ -14,13 +14,13 @@ export const FooterSection = ({ onShareClick, onPrintClick }) => {
   };
 
   return (
-    <footer className="footer-section pt-5 pb-4 position-relative" style={{ background: 'var(--maroon-gradient)' }}>
+    <footer className="footer-section pt-4 pb-3 position-relative" style={{ background: 'var(--maroon-gradient)' }}>
       {/* Decorative top mango toran */}
       <div className="position-absolute top-0 start-0 end-0 opacity-75">
         <MangoToran />
       </div>
 
-      <div className="container text-center pt-4" data-reveal="up-to-bottom">
+      <div className="container text-center pt-3" data-reveal="up-to-bottom">
         {/* Sacred Kalash & Diyas */}
         <div className="d-flex justify-content-center align-items-center gap-4 mb-3">
           <DiyaMotif size={42} />
@@ -30,10 +30,10 @@ export const FooterSection = ({ onShareClick, onPrintClick }) => {
 
         {/* Shloka Quote */}
         <div className="my-3 px-3">
-          <blockquote className="font-royal text-gold-shimmer fs-5 fst-italic mb-1">
+          <blockquote className="font-royal fs-5 fst-italic mb-1" style={{ color: '#FFE58F' }}>
             {invitationConfig.footer.quote}
           </blockquote>
-          <p className="font-editorial text-warning-subtle small opacity-75">
+          <p className="font-editorial small mb-0" style={{ color: 'rgba(255, 248, 231, 0.88)' }}>
             {invitationConfig.footer.quoteTranslation}
           </p>
         </div>
@@ -58,7 +58,7 @@ export const FooterSection = ({ onShareClick, onPrintClick }) => {
           <h4 className="font-royal text-white fs-4 fw-bold mt-1">
             {invitationConfig.family.hosts}
           </h4>
-          <div className="font-telugu text-warning-subtle small">
+          <div className="font-telugu small" style={{ color: '#F6D983' }}>
             {invitationConfig.family.hostsTelugu}
           </div>
           <div className="font-sans text-light small opacity-75 mt-1">
@@ -105,13 +105,11 @@ export const FooterSection = ({ onShareClick, onPrintClick }) => {
         </div>
 
         {/* Copyright / Auspicious blessing */}
-        <div className="mt-4 pt-3 border-top border-warning border-opacity-25 text-warning-subtle small font-sans opacity-75">
-          <div className="d-flex align-items-center justify-content-center gap-1">
-            <span>Designed with</span>
-            <Heart size={14} className="text-danger fill-danger" />
-            <span>for Medapati Family Griha Pravesham • 2026</span>
+        <div className="mt-4 pt-3 px-2 mx-auto border-top border-warning border-opacity-25 small font-sans" style={{ color: '#FFF8E7', maxWidth: '540px' }}>
+          <div className="text-center" style={{ lineHeight: '1.5' }}>
+            Designed with <Heart size={13} className="text-danger fill-danger mx-1 align-text-bottom" /> for Medapati Family Griha Pravesham • 2026
           </div>
-          <div className="mt-1 font-telugu" style={{ fontSize: '0.75rem' }}>
+          <div className="mt-1 font-telugu" style={{ fontSize: '0.76rem', color: '#FFE58F' }}>
             ॥ శుభమస్తు • అవిఘ్నమస్తు • ఐశ్వర్యమస్తు ॥
           </div>
         </div>

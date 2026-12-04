@@ -33,10 +33,10 @@ export const VenueSection = () => {
   };
 
   return (
-    <section id="venue" className="venue-section py-5">
+    <section id="venue" className="venue-section py-3">
       <div className="container" style={{ maxWidth: '820px' }}>
         {/* Section Title */}
-        <div className="text-center mb-3" data-reveal="up-to-bottom">
+        <div className="text-center mb-2" data-reveal="up-to-bottom">
           <div className="d-flex align-items-center justify-content-center gap-2 mb-1">
             <LotusMotif size={16} />
             <span className="font-royal text-gold-deep fw-bold text-uppercase letter-spacing-2" style={{ fontSize: '0.7rem' }}>
@@ -55,7 +55,7 @@ export const VenueSection = () => {
         <div className="row g-4 align-items-stretch justify-content-center">
           {/* Address Information (Card-Free) */}
           <div className="col-12 col-lg-5" data-reveal="up-to-bottom" data-reveal-delay="1">
-            <div className="h-100 py-3 px-2 px-md-3 d-flex flex-column justify-content-between position-relative">
+            <div className="h-100 py-2 px-2 px-md-3 d-flex flex-column justify-content-between position-relative">
 
               <div>
                 <div className="d-inline-flex p-3 rounded-circle bg-warning bg-opacity-25 text-warning-emphasis mb-3">
@@ -94,7 +94,7 @@ export const VenueSection = () => {
                     <Car size={16} />
                     <span>Valet & Guest Parking Available</span>
                   </div>
-                  Dedicated parking space is arranged for all guests at the Royal Palms Clubhouse premises adjacent to Villa #42.
+                  Dedicated parking space is arranged for all guests near the residence in Anakapalli.
                 </div>
               </div>
 
@@ -152,7 +152,7 @@ export const VenueSection = () => {
               <div className="ratio ratio-16x9 flex-grow-1 rounded-bottom-3 overflow-hidden border border-cream-border">
                 <iframe
                   title="Venue Google Maps Location"
-                  src="https://maps.google.com/maps?q=17.4190,78.3489&hl=en&z=15&output=embed"
+                  src="https://maps.google.com/maps?q=17.6896,83.0024&hl=en&z=14&output=embed"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}

@@ -70,10 +70,10 @@ export const EventDetails = () => {
   };
 
   return (
-    <section id="rituals" className="event-details-section py-5">
+    <section id="rituals" className="event-details-section py-3">
       <div className="container">
         {/* Section Heading */}
-        <div className="text-center mb-4" data-reveal="up-to-bottom">
+        <div className="text-center mb-2" data-reveal="up-to-bottom">
           <div className="d-flex align-items-center justify-content-center gap-2 mb-2">
             <LotusMotif size={24} />
             <span className="font-royal text-gold-deep small fw-bold text-uppercase letter-spacing-2">
@@ -93,8 +93,8 @@ export const EventDetails = () => {
         </div>
 
         {/* Calendar Sync Action Banner */}
-        <div className="text-center mb-5 no-print">
-          <div className="d-inline-flex flex-wrap gap-2 justify-content-center p-2 rounded-pill bg-white border border-warning-subtle shadow-sm">
+        <div className="text-center mb-3 no-print">
+          <div className="d-inline-flex flex-wrap gap-2 justify-content-center">
             <a
               href={createGoogleCalendarUrl()}
               target="_blank"
@@ -157,7 +157,7 @@ export const EventDetails = () => {
         </div>
 
         {/* Traditional Lunch Feast Highlight (Hairline Band) */}
-        <div className="mt-5 py-4 px-3 royal-hairline-band text-center mx-auto" style={{ maxWidth: '750px' }} data-reveal="up-to-bottom">
+        <div className="mt-3 py-3 px-3 royal-hairline-band text-center mx-auto" style={{ maxWidth: '750px' }} data-reveal="up-to-bottom">
           <div className="d-flex justify-content-center mb-2">
             <Utensils size={32} className="text-gold-antique" />
           </div>
