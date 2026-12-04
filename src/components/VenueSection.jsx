@@ -89,7 +89,7 @@ export const VenueSection = () => {
                 </div>
 
                 {/* Helpful notes (parking, assistance) */}
-                <div className="p-3 rounded-3 bg-light border border-warning-subtle small text-muted font-sans my-3">
+                <div className="p-3 rounded-3 small text-muted font-sans my-3" style={{ background: 'rgba(255, 248, 231, 0.08)', border: '1px solid rgba(212, 175, 55, 0.35)' }}>
                   <div className="d-flex align-items-center gap-2 text-maroon-royal fw-bold mb-1">
                     <Car size={16} />
                     <span>Valet & Guest Parking Available</span>

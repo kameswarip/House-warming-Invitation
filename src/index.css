@@ -31,7 +31,7 @@
   --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
 
   --gold-gradient: linear-gradient(135deg, #BF953F 0%, #FCF6BA 25%, #B38728 50%, #FBF5B7 75%, #AA771C 100%);
-  --gold-text-gradient: linear-gradient(135deg, #8C6212 0%, #C59B27 30%, #E5C158 50%, #C59B27 70%, #8C6212 100%);
+  --gold-text-gradient: linear-gradient(135deg, #D4AF37 0%, #FFF2B2 30%, #FFE07D 50%, #FFF2B2 70%, #C59B27 100%);
   --maroon-gradient: linear-gradient(145deg, #4A0E17 0%, #670D1E 50%, #36070E 100%);
   --cream-card-gradient: linear-gradient(180deg, #FFFFFF 0%, #FDFBF7 40%, #FAF5EA 100%);
 
@@ -54,22 +54,75 @@ html {
 body {
   margin: 0;
   padding: 0;
-  background-color: var(--color-cream-soft);
-  color: var(--color-text-dark);
+  background-color: #36070E;
+  color: #FFF8E7;
   font-family: var(--font-sans);
   line-height: 1.6;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
 
-/* Subtle Traditional Background Texture */
+/* Deep Royal Maroon Background with Subtle Gold Pattern */
 .indian-pattern-bg {
-  background-color: #FAF6ED;
+  background-color: #4A0E17;
   background-image:
-    radial-gradient(#D4AF37 0.75px, transparent 0.75px),
-    radial-gradient(#4A0E17 0.5px, #FAF6ED 0.5px);
-  background-size: 30px 30px;
-  background-position: 0 0, 15px 15px;
+    radial-gradient(rgba(212, 175, 55, 0.1) 0.75px, transparent 0.75px),
+    linear-gradient(145deg, #4A0E17 0%, #670D1E 50%, #36070E 100%);
+  background-size: 32px 32px, 100% 100%;
+  background-attachment: scroll, fixed;
+  color: #FFF8E7 !important;
+}
+
+/* High-contrast Ivory & Gold text on Deep Maroon (excluding light modal cards) */
+.indian-pattern-bg .main-invitation-content .text-maroon-royal {
+  color: #FFFFFF !important;
+}
+
+.indian-pattern-bg .main-invitation-content .text-maroon-dark {
+  color: #FFF3D6 !important;
+}
+
+.indian-pattern-bg .main-invitation-content .text-dark {
+  color: #FFF8E7 !important;
+}
+
+.indian-pattern-bg .main-invitation-content .text-muted {
+  color: rgba(255, 245, 224, 0.84) !important;
+}
+
+.indian-pattern-bg .main-invitation-content .text-gold-deep {
+  color: #F6D983 !important;
+}
+
+.indian-pattern-bg .main-invitation-content .text-gold-antique {
+  color: #FFE58F !important;
+}
+
+.indian-pattern-bg .main-invitation-content .btn-royal-outline {
+  color: #FFE58F;
+  border-color: rgba(212, 175, 55, 0.75);
+  background: rgba(255, 248, 231, 0.06);
+}
+
+.indian-pattern-bg .main-invitation-content .btn-royal-outline:hover {
+  background: rgba(212, 175, 55, 0.18);
+  color: #FFFFFF;
+}
+
+.indian-pattern-bg .royal-map-frame .text-maroon-royal {
+  color: var(--color-maroon-royal) !important;
+}
+
+.indian-pattern-bg .royal-map-frame .text-gold-deep {
+  color: var(--color-gold-deep) !important;
+}
+
+.indian-pattern-bg .royal-map-frame .text-gold-antique {
+  color: var(--color-gold-antique) !important;
+}
+
+.indian-pattern-bg .royal-map-frame .text-muted {
+  color: #5C4B43 !important;
 }
 
 /* Typography styles */
@@ -647,6 +700,110 @@ body {
 }
 
 /* ============================================================
+   Divine Aura, Halo & Sparkle Effects around Lord Ganesha
+   ============================================================ */
+
+.ganesha-divine-stage {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 250px;
+  height: 235px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.ganesha-radiant-glow {
+  position: absolute;
+  inset: 6px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 223, 128, 0.52) 0%,
+    rgba(212, 175, 55, 0.22) 45%,
+    rgba(212, 175, 55, 0) 72%
+  );
+  animation: ganeshaGlowPulse 4s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.ganesha-sunburst-rays {
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+  background: repeating-conic-gradient(
+    from 0deg,
+    rgba(212, 175, 55, 0.14) 0deg 8deg,
+    transparent 8deg 20deg
+  );
+  -webkit-mask-image: radial-gradient(circle, rgba(0, 0, 0, 0.85) 28%, transparent 70%);
+  mask-image: radial-gradient(circle, rgba(0, 0, 0, 0.85) 28%, transparent 70%);
+  animation: ganeshaSpinSlow 34s linear infinite;
+  pointer-events: none;
+}
+
+.ganesha-halo-ring {
+  position: absolute;
+  inset: 14px;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(197, 155, 39, 0.45);
+  animation: ganeshaSpinSlow 26s linear infinite reverse;
+  pointer-events: none;
+}
+
+.ganesha-hero-img {
+  position: relative;
+  z-index: 2;
+  max-height: 205px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: #FFFDF7;
+  padding: 6px;
+  border: 2px solid rgba(212, 175, 55, 0.75);
+  box-shadow: 0 0 28px rgba(255, 223, 128, 0.42);
+  animation: ganeshaGentleFloat 5s ease-in-out infinite;
+}
+
+.ganesha-sparkle {
+  position: absolute;
+  z-index: 3;
+  width: 10px;
+  height: 10px;
+  pointer-events: none;
+  background: radial-gradient(circle, #FFF9D6 0%, #E5B942 55%, transparent 75%);
+  clip-path: polygon(50% 0%, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0% 50%, 38% 38%);
+  animation: ganeshaSparkleTwinkle 2.8s ease-in-out infinite;
+}
+
+.ganesha-sparkle.sp-1 { top: 14%; left: 16%; animation-delay: 0s; width: 12px; height: 12px; }
+.ganesha-sparkle.sp-2 { top: 12%; right: 16%; animation-delay: 0.7s; }
+.ganesha-sparkle.sp-3 { top: 44%; left: 6%; animation-delay: 1.4s; width: 9px; height: 9px; }
+.ganesha-sparkle.sp-4 { top: 48%; right: 6%; animation-delay: 2.1s; width: 12px; height: 12px; }
+.ganesha-sparkle.sp-5 { bottom: 18%; left: 18%; animation-delay: 1.0s; }
+.ganesha-sparkle.sp-6 { bottom: 16%; right: 18%; animation-delay: 1.8s; width: 9px; height: 9px; }
+
+@keyframes ganeshaSpinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes ganeshaGlowPulse {
+  0%, 100% { transform: scale(0.96); opacity: 0.82; }
+  50% { transform: scale(1.06); opacity: 1; }
+}
+
+@keyframes ganeshaGentleFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes ganeshaSparkleTwinkle {
+  0%, 100% { transform: scale(0.5) rotate(0deg); opacity: 0.25; }
+  50% { transform: scale(1.25) rotate(45deg); opacity: 1; }
+}
+
+/* ============================================================
    Premium Card-Free Royal Scroll Styling
    ============================================================ */
 
@@ -655,14 +812,14 @@ body {
 }
 
 .royal-hairline-band {
-  border-top: 1px solid rgba(197, 155, 39, 0.38);
-  border-bottom: 1px solid rgba(197, 155, 39, 0.38);
+  border-top: 1px solid rgba(212, 175, 55, 0.45);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.45);
   background: linear-gradient(
     90deg,
     transparent 0%,
-    rgba(255, 250, 235, 0.55) 20%,
-    rgba(255, 250, 235, 0.72) 50%,
-    rgba(255, 250, 235, 0.55) 80%,
+    rgba(255, 223, 128, 0.08) 25%,
+    rgba(255, 223, 128, 0.12) 50%,
+    rgba(255, 223, 128, 0.08) 75%,
     transparent 100%
   );
 }
@@ -684,14 +841,14 @@ body {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   max-width: 640px;
   margin: 0 auto;
-  border-top: 1px solid rgba(197, 155, 39, 0.35);
-  border-bottom: 1px solid rgba(197, 155, 39, 0.35);
+  border-top: 1px solid rgba(212, 175, 55, 0.45);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.45);
   padding: 0.75rem 0;
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(255, 252, 242, 0.55) 25%,
-    rgba(255, 252, 242, 0.55) 75%,
+    rgba(255, 223, 128, 0.07) 25%,
+    rgba(255, 223, 128, 0.07) 75%,
     transparent
   );
 }
@@ -761,12 +918,12 @@ body {
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background: #FFFDF7;
-  border: 1.5px solid #C59B27;
+  background: #4A0E17;
+  border: 1.5px solid #FFE58F;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 0 0 4px rgba(255, 250, 235, 0.9);
+  box-shadow: 0 0 0 4px rgba(74, 14, 23, 0.95);
 }
 
 .sacred-timeline-item.is-muhurtham .sacred-timeline-node {

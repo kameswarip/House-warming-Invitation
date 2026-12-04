@@ -16,18 +16,24 @@ export const InvitationSection = () => {
           <div className="col-12 col-lg-10 col-xl-9">
             {/* Seamless Royal Scroll Hero (Card-Free) */}
             <div className="royal-scroll-container px-2 px-sm-4 px-md-5 py-1 position-relative text-center" data-reveal="up-to-bottom">
-                {/* Top Lord Ganesha Illustration */}
+                {/* Top Lord Ganesha Illustration with Divine Aura & Sparkles */}
                 <div className="text-center mt-0 mb-2">
-                  <img
-                    src={`${import.meta.env.BASE_URL}ganesha-top.jpg`}
-                    alt="Sri Ganeshaya Namaha"
-                    className="img-fluid mx-auto d-block"
-                    style={{
-                      maxHeight: '215px',
-                      objectFit: 'contain',
-                      mixBlendMode: 'multiply'
-                    }}
-                  />
+                  <div className="ganesha-divine-stage">
+                    <div className="ganesha-radiant-glow" />
+                    <div className="ganesha-sunburst-rays" />
+                    <div className="ganesha-halo-ring" />
+                    <span className="ganesha-sparkle sp-1" />
+                    <span className="ganesha-sparkle sp-2" />
+                    <span className="ganesha-sparkle sp-3" />
+                    <span className="ganesha-sparkle sp-4" />
+                    <span className="ganesha-sparkle sp-5" />
+                    <span className="ganesha-sparkle sp-6" />
+                    <img
+                      src={`${import.meta.env.BASE_URL}ganesha-top.jpg`}
+                      alt="Sri Ganeshaya Namaha"
+                      className="img-fluid mx-auto d-block ganesha-hero-img"
+                    />
+                  </div>
                   <div className="font-telugu text-maroon-royal fw-bold fs-4 mt-2">
                     {invitationConfig.sacred.ganeshaTelugu}
                   </div>
