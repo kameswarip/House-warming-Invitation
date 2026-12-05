@@ -1,10 +1,9 @@
 import React from 'react';
 import { invitationConfig } from '../config/invitationConfig';
-import { 
-  LotusMotif, 
-  DiyaMotif, 
-  KalashMotif, 
-  MangoToran 
+import {
+  LotusMotif,
+  DiyaMotif,
+  KalashMotif
 } from './motifs/TraditionalMotifs';
 import { ChevronUp, Heart, Sparkles, Share2, Printer } from 'lucide-react';
 
@@ -15,12 +14,7 @@ export const FooterSection = ({ onShareClick, onPrintClick }) => {
 
   return (
     <footer className="footer-section pt-4 pb-3 position-relative" style={{ background: 'var(--maroon-gradient)' }}>
-      {/* Decorative top mango toran */}
-      <div className="position-absolute top-0 start-0 end-0 opacity-75">
-        <MangoToran />
-      </div>
-
-      <div className="container text-center pt-3" data-reveal="up-to-bottom">
+      <div className="container text-center pt-2" data-reveal="up-to-bottom">
         {/* Sacred Kalash & Diyas */}
         <div className="d-flex justify-content-center align-items-center gap-4 mb-3">
           <DiyaMotif size={42} />

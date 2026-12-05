@@ -79,6 +79,25 @@ export const InvitationSection = () => {
                   <KalashMotif size={56} />
                 </div>
 
+                {/* Sacred Cow & Calf Entering the New Home (Go Pravesham) */}
+                <div className="my-3 mx-auto" style={{ maxWidth: '380px' }}>
+                  <img
+                    src={`${import.meta.env.BASE_URL}go-pravesham.jpg`}
+                    alt="Sacred Cow and Calf Entering New Home - Go Pravesham"
+                    className="img-fluid mx-auto d-block rounded-4"
+                    style={{
+                      maxHeight: '340px',
+                      width: '100%',
+                      objectFit: 'cover',
+                      border: '2px solid rgba(212, 175, 55, 0.75)',
+                      boxShadow: '0 12px 32px rgba(0, 0, 0, 0.45), 0 0 22px rgba(212, 175, 55, 0.25)'
+                    }}
+                  />
+                  <div className="font-telugu text-gold-deep small mt-2 fw-semibold">
+                    ॥ శుభ గో ప్రవేశం • Sacred Go Pravesham ॥
+                  </div>
+                </div>
+
                 {/* Warm Invitation Note */}
                 <p className="font-sans text-muted lead fs-6 px-2 px-md-5 mx-auto mb-3" style={{ maxWidth: '680px' }}>
                   {invitationConfig.sacred.invitationNote}
@@ -144,7 +163,7 @@ export const InvitationSection = () => {
                           {invitationConfig.event.auspiciousMuhurtham}
                         </div>
                         <div className="small text-gold-deep fw-semibold">
-                          Sumuhurtham (Royal Entry)
+                          Gruha Pravesham &amp; Shankusthapanam
                         </div>
                       </div>
                     </div>

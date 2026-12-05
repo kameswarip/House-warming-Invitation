@@ -127,31 +127,46 @@ export const EventDetails = () => {
                 {getRitualIcon(ritual.icon)}
               </div>
 
-              <div className="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-1">
-                <span className="font-royal fw-bold text-maroon-royal" style={{ fontSize: '0.95rem', letterSpacing: '0.04em' }}>
-                  {ritual.time}
-                </span>
-                {ritual.isMuhurtham && (
-                  <span className="font-royal fw-bold text-uppercase text-danger" style={{ fontSize: '0.72rem', letterSpacing: '0.08em' }}>
-                    ★ Main Muhurtham
-                  </span>
+              <div className="d-flex flex-column flex-sm-row align-items-start gap-3">
+                {ritual.image && (
+                  <img
+                    src={`${import.meta.env.BASE_URL}${ritual.image}`}
+                    alt={ritual.title}
+                    className="rounded-3 flex-shrink-0"
+                    style={{
+                      width: '92px',
+                      height: '92px',
+                      objectFit: 'cover',
+                      border: '1.5px solid rgba(212, 175, 55, 0.72)',
+                      boxShadow: '0 6px 16px rgba(0, 0, 0, 0.35), 0 0 12px rgba(212, 175, 55, 0.2)'
+                    }}
+                  />
                 )}
-                {ritual.isFeast && (
-                  <span className="font-royal fw-bold text-uppercase text-success" style={{ fontSize: '0.72rem', letterSpacing: '0.08em' }}>
-                    ★ Maha Prasadam
-                  </span>
-                )}
-              </div>
+                <div className="flex-grow-1">
+                  <div className="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-1">
+                    <span className="font-royal fw-bold text-maroon-royal" style={{ fontSize: '0.95rem', letterSpacing: '0.04em' }}>
+                      {ritual.time}
+                    </span>
+                    {ritual.isMuhurtham && (
+                      <span className="font-royal fw-bold text-uppercase text-gold-antique" style={{ fontSize: '0.72rem', letterSpacing: '0.08em' }}>
+                        ★ Main Muhurtham
+                      </span>
+                    )}
+                    {ritual.isFeast && (
+                      <span className="font-royal fw-bold text-uppercase text-success" style={{ fontSize: '0.72rem', letterSpacing: '0.08em' }}>
+                        ★ Maha Prasadam
+                      </span>
+                    )}
+                  </div>
 
-              <h4 className="font-royal fw-bold text-maroon-dark fs-5 mb-1">
-                {ritual.title}
-              </h4>
-              <div className="font-telugu text-gold-deep small fw-semibold mb-2">
-                {ritual.teluguTitle}
+                  <h4 className="font-royal fw-bold text-maroon-dark fs-5 mb-1">
+                    {ritual.title}
+                  </h4>
+                  <div className="font-telugu text-gold-deep small fw-semibold mb-0">
+                    {ritual.teluguTitle}
+                  </div>
+                </div>
               </div>
-              <p className="font-sans text-muted small mb-0" style={{ lineHeight: '1.6' }}>
-                {ritual.description}
-              </p>
             </div>
           ))}
         </div>
