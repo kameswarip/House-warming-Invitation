@@ -26,9 +26,9 @@ export const invitationConfig = {
 
   // Event Date & Time (ISO format for live countdown and calendar sync)
   event: {
-    dateFormatted: "Sunday, 13th December 2026",
-    teluguTithi: "శ్రీ పరాభవ నామ సంవత్సరం • మార్గశిర శుద్ధ పంచమి • శ్రవణ నక్షత్రయుక్త ఆదివారం",
-    auspiciousMuhurtham: "Night 03:55 AM (రాత్రి 03:55 ని||లకు)",
+    dateFormatted: "Sunday, 13th Dec 2026 (Early Morning Monday)",
+    teluguTithi: "శ్రీ పరాభవ నామ సంవత్సరం • మార్గశిర శుద్ధ పంచమి • శ్రవణ నక్షత్రయుక్త ఆదివారం (తెల్లవారితే సోమవారం)",
+    auspiciousMuhurtham: "03:55 AM (రాత్రి 03:55 ని||లకు • తెల్లవారితే సోమవారం)",
     // Target time for live countdown timer (Sunday 13 Dec night -> 14 Dec at 03:55 IST)
     targetCountdownDate: "2026-12-14T03:55:00+05:30",
     calendarSummary: "Gruha Pravesham & Shankusthapanam - Medapati Family",
@@ -131,7 +131,7 @@ export const invitationConfig = {
   // Share & Footer details
   share: {
     title: "Gruha Pravesham Invitation - Medapati Family",
-    text: "🌸 *Gruha Pravesham Invitation* 🌸\n\nWith the divine blessings of the Almighty, we warmly invite you and your family to our new home's Housewarming Ceremony on Sunday, 13th December 2026.\n\n📍 *Venue:* Sri Sai Nilayam, Anakapalli, Andhra Pradesh.\n\nKindly view our digital invitation card here:",
+    text: "🌸 *Gruha Pravesham & Shankusthapanam Invitation* 🌸\n\nWith the divine blessings of the Almighty, we warmly invite you and your family to our new home's Ceremony on Sunday, 13th December 2026 (Early Morning Monday, 03:55 AM).\n\n📍 *Venue:* Sri Sai Nilayam, Anakapalli, Andhra Pradesh.\n\nKindly view our digital invitation card here:",
   },
 
   footer: {

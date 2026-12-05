@@ -199,6 +199,23 @@ const PillarWithBananaLeaves = ({ side = 'left' }) => {
         <filter id={`leafShadow-${side}`} x="-15%" y="-15%" width="130%" height="130%">
           <feDropShadow dx="1" dy="2" stdDeviation="2" floodColor="#1A2C0A" floodOpacity="0.28" />
         </filter>
+        <linearGradient id={`bananaRipe-${side}`} x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stopColor="#94B536" />
+          <stop offset="28%" stopColor="#F5D547" />
+          <stop offset="72%" stopColor="#E6B322" />
+          <stop offset="100%" stopColor="#A67408" />
+        </linearGradient>
+        <linearGradient id={`bananaFresh-${side}`} x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stopColor="#759E29" />
+          <stop offset="35%" stopColor="#DCE04E" />
+          <stop offset="80%" stopColor="#C9BA2C" />
+          <stop offset="100%" stopColor="#85740A" />
+        </linearGradient>
+        <linearGradient id={`bananaBud-${side}`} x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stopColor="#9E2442" />
+          <stop offset="55%" stopColor="#6E1228" />
+          <stop offset="100%" stopColor="#3B0613" />
+        </linearGradient>
       </defs>
 
       {/* Realistic Botanical Banana Leaves (Arati Chettu) */}
@@ -277,6 +294,113 @@ const PillarWithBananaLeaves = ({ side = 'left' }) => {
       {/* Pillar Base Pedestal */}
       <rect x="0" y="530" width="70" height="14" rx="2" fill={`url(#pillarWood-${side})`} />
       <rect x="0" y="544" width="78" height="16" rx="2" fill="#361E0F" />
+
+      {/* Realistic Hanging Banana Bunch (Arati Gela) */}
+      <g filter={`url(#leafShadow-${side})`}>
+        {/* Thick arching green banana stalk */}
+        <path
+          d="M36 184 Q78 186 90 218 L90 318"
+          stroke="#4E7321"
+          strokeWidth="5.5"
+          strokeLinecap="round"
+          fill="none"
+        />
+        <path
+          d="M36 184 Q78 186 90 218 L90 318"
+          stroke="#88AD42"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+          fill="none"
+          opacity="0.7"
+        />
+
+        {/* Tier 1 (Top Hand - 6 Curved Bananas) */}
+        {[
+          { x: 75, y: 218, rot: -26, sc: 0.95 },
+          { x: 81, y: 220, rot: -12, sc: 1.0 },
+          { x: 88, y: 221, rot: 2, sc: 1.04 },
+          { x: 95, y: 220, rot: 16, sc: 1.0 },
+          { x: 101, y: 218, rot: 30, sc: 0.94 },
+        ].map((b, idx) => (
+          <g key={`t1-${idx}`} transform={`translate(${b.x}, ${b.y}) rotate(${b.rot}) scale(${b.sc})`}>
+            <path
+              d="M-3 0 C-7 12, -5 28, 3 36 C6 38, 8 36, 7 32 C3 22, 2 10, 3 0 Z"
+              fill={`url(#bananaRipe-${side})`}
+              stroke="#7A5A0A"
+              strokeWidth="0.6"
+            />
+            <path d="M-1 4 Q-2 18 4 32" stroke="#FFF4B8" strokeWidth="0.8" fill="none" opacity="0.55" />
+            <circle cx="5.5" cy="35.5" r="1.1" fill="#422806" />
+          </g>
+        ))}
+
+        {/* Tier 2 (Middle Hand - 5 Curved Bananas) */}
+        {[
+          { x: 76, y: 244, rot: -22, sc: 0.92 },
+          { x: 83, y: 246, rot: -8, sc: 0.96 },
+          { x: 90, y: 247, rot: 6, sc: 0.98 },
+          { x: 97, y: 245, rot: 20, sc: 0.92 },
+          { x: 102, y: 242, rot: 32, sc: 0.86 },
+        ].map((b, idx) => (
+          <g key={`t2-${idx}`} transform={`translate(${b.x}, ${b.y}) rotate(${b.rot}) scale(${b.sc})`}>
+            <path
+              d="M-3 0 C-7 11, -5 26, 3 33 C6 35, 8 33, 7 29 C3 20, 2 9, 3 0 Z"
+              fill={`url(#bananaRipe-${side})`}
+              stroke="#7A5A0A"
+              strokeWidth="0.6"
+            />
+            <path d="M-1 4 Q-2 16 4 29" stroke="#FFF4B8" strokeWidth="0.7" fill="none" opacity="0.5" />
+            <circle cx="5.5" cy="32.5" r="1.1" fill="#422806" />
+          </g>
+        ))}
+
+        {/* Tier 3 (Lower Hand - 4 Fresh Yellow-Green Bananas) */}
+        {[
+          { x: 79, y: 270, rot: -18, sc: 0.85 },
+          { x: 86, y: 272, rot: -4, sc: 0.88 },
+          { x: 93, y: 272, rot: 10, sc: 0.88 },
+          { x: 99, y: 270, rot: 24, sc: 0.82 },
+        ].map((b, idx) => (
+          <g key={`t3-${idx}`} transform={`translate(${b.x}, ${b.y}) rotate(${b.rot}) scale(${b.sc})`}>
+            <path
+              d="M-3 0 C-6 10, -4 23, 3 30 C5.5 32, 7.5 30, 6.5 26 C3 18, 2 8, 3 0 Z"
+              fill={`url(#bananaFresh-${side})`}
+              stroke="#5A6B12"
+              strokeWidth="0.6"
+            />
+            <circle cx="5" cy="29.5" r="1" fill="#3B2A08" />
+          </g>
+        ))}
+
+        {/* Tier 4 (Small Bottom Cluster - 3 Greenish Bananas) */}
+        {[
+          { x: 82, y: 294, rot: -14, sc: 0.74 },
+          { x: 89, y: 295, rot: 2, sc: 0.76 },
+          { x: 96, y: 294, rot: 16, sc: 0.74 },
+        ].map((b, idx) => (
+          <g key={`t4-${idx}`} transform={`translate(${b.x}, ${b.y}) rotate(${b.rot}) scale(${b.sc})`}>
+            <path
+              d="M-3 0 C-6 9, -4 21, 3 27 C5 29, 7 27, 6 24 C3 16, 2 7, 3 0 Z"
+              fill={`url(#bananaFresh-${side})`}
+              stroke="#5A6B12"
+              strokeWidth="0.6"
+            />
+            <circle cx="4.8" cy="26.5" r="0.9" fill="#3B2A08" />
+          </g>
+        ))}
+
+        {/* Maroon Banana Blossom Bud (Arati Puvvu) at Tip */}
+        <g transform="translate(90, 316)">
+          <path
+            d="M0 0 C-9 6, -10 20, 0 30 C10 20, 9 6, 0 0 Z"
+            fill={`url(#bananaBud-${side})`}
+            stroke="#360410"
+            strokeWidth="0.6"
+          />
+          <path d="M-5 8 Q0 18 5 8" stroke="#D96B84" strokeWidth="0.8" fill="none" opacity="0.6" />
+          <path d="M-3 15 Q0 23 3 15" stroke="#D96B84" strokeWidth="0.7" fill="none" opacity="0.55" />
+        </g>
+      </g>
     </svg>
   );
 };
