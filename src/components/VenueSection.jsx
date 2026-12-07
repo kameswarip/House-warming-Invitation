@@ -68,18 +68,30 @@ export const VenueSection = () => {
 
                 {/* Address Details */}
                 <div className="venue-address-block mb-3">
-                  <p className="font-royal fs-6 text-maroon-dark fw-bold mb-1">
+                  <p
+                    className="font-royal text-maroon-dark fw-bold mb-1"
+                    style={{ fontSize: 'clamp(0.78rem, 2.5vw, 1rem)', whiteSpace: 'nowrap', lineHeight: 1.6 }}
+                  >
                     {invitationConfig.venue.plotDetails}
                   </p>
-                  <p className="font-sans text-muted mb-1">
+                  <p
+                    className="font-sans text-muted mb-1"
+                    style={{ fontSize: 'clamp(0.76rem, 2.4vw, 0.96rem)', whiteSpace: 'nowrap', lineHeight: 1.6 }}
+                  >
                     {invitationConfig.venue.street}
                   </p>
                   {invitationConfig.venue.landmark && (
-                    <p className="font-sans text-muted mb-1">
+                    <p
+                      className="font-sans text-muted mb-1"
+                      style={{ fontSize: 'clamp(0.76rem, 2.4vw, 0.96rem)', lineHeight: 1.6 }}
+                    >
                       <strong className="text-dark">Landmark:</strong> {invitationConfig.venue.landmark}
                     </p>
                   )}
-                  <p className="font-sans text-dark fw-semibold mb-0">
+                  <p
+                    className="font-sans text-dark fw-semibold mb-0"
+                    style={{ fontSize: 'clamp(0.76rem, 2.4vw, 0.96rem)', whiteSpace: 'nowrap', lineHeight: 1.6 }}
+                  >
                     {invitationConfig.venue.city}, {invitationConfig.venue.state} - {invitationConfig.venue.pincode}
                   </p>
                 </div>
