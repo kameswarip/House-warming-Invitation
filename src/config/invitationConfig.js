@@ -31,7 +31,7 @@ export const invitationConfig = {
     // Target time for live countdown timer (Sunday 13 Dec night -> 14 Dec at 03:55 IST)
     targetCountdownDate: "2026-12-14T03:55:00+05:30",
     calendarSummary: "Gruha Pravesham & Shankusthapanam - Medapati Family",
-    calendarDescription: "Join us for the auspicious Gruha Pravesham & Shankusthapanam Ceremony and Lunch Feast at Sri Sai Nilayam, Anakapalli.",
+    calendarDescription: "Join us for the auspicious Gruha Pravesham & Shankusthapanam Ceremony and Lunch Feast at Medapati Harivillu, Anakapalle.",
   },
 
   // Detailed Rituals Schedule
@@ -89,7 +89,7 @@ export const invitationConfig = {
 
   // Venue & Location
   venue: {
-    homeName: "Sri Sai Nilayam (శ్రీ సాయి నిలయం)",
+    homeName: "Medapati Harivillu (మేడపాటి హరివిల్లు)",
     plotDetails: "House No: 12-5, Street No: 2",
     street: "Saradha Nagara, Kothuru Panchayati",
     landmark: "",

@@ -1,13 +1,11 @@
 import React, { useState } from 'react';
 import { invitationConfig } from '../config/invitationConfig';
-import { 
-  MapPin, 
-  Navigation, 
-  Copy, 
-  Check, 
-  ExternalLink, 
-  Compass, 
-  Car 
+import {
+  Navigation,
+  Copy,
+  Check,
+  ExternalLink,
+  Compass
 } from 'lucide-react';
 import { LotusMotif, OrnateCorner } from './motifs/TraditionalMotifs';
 
@@ -58,10 +56,6 @@ export const VenueSection = () => {
             <div className="h-100 py-2 px-2 px-md-3 d-flex flex-column justify-content-between position-relative">
 
               <div>
-                <div className="d-inline-flex p-3 rounded-circle bg-warning bg-opacity-25 text-warning-emphasis mb-3 mx-auto mx-lg-0">
-                  <MapPin size={32} className="text-maroon-royal" />
-                </div>
-
                 {/* Home Name */}
                 <h3 className="font-decorative text-maroon-royal fs-3 fw-bold mb-1">
                   {invitationConfig.venue.homeName}
@@ -88,15 +82,6 @@ export const VenueSection = () => {
                   <p className="font-sans text-dark fw-semibold mb-0">
                     {invitationConfig.venue.city}, {invitationConfig.venue.state} - {invitationConfig.venue.pincode}
                   </p>
-                </div>
-
-                {/* Helpful notes (parking, assistance) */}
-                <div className="p-3 rounded-3 small text-muted font-sans my-3" style={{ background: 'rgba(255, 248, 231, 0.08)', border: '1px solid rgba(212, 175, 55, 0.35)' }}>
-                  <div className="d-flex align-items-center gap-2 text-maroon-royal fw-bold mb-1">
-                    <Car size={16} />
-                    <span>Valet & Guest Parking Available</span>
-                  </div>
-                  Dedicated parking space is arranged for all guests near the residence in Anakapalle.
                 </div>
               </div>
 

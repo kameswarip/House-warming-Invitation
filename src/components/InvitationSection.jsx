@@ -37,8 +37,17 @@ export const InvitationSection = () => {
                 </div>
 
                 {/* Blessings from Almighty & Elders */}
-                <div className="my-3 px-2 px-md-4">
-                  <div className="font-editorial fst-italic text-muted mb-1 fs-6">
+                <div className="my-2 px-0 px-md-4">
+                  <div
+                    className="font-editorial fst-italic text-muted mb-1 mx-auto"
+                    style={{
+                      maxWidth: '340px',
+                      fontSize: 'clamp(0.78rem, 2.2vw, 0.94rem)',
+                      lineHeight: 1.55,
+                      textAlign: 'justify',
+                      textAlignLast: 'center'
+                    }}
+                  >
                     {invitationConfig.sacred.blessingEnglish}
                   </div>
                   <div className="font-telugu text-maroon-royal small">
