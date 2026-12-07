@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { invitationConfig } from '../config/invitationConfig';
-import { Clock, Sparkles } from 'lucide-react';
-import { LotusMotif, RangoliDivider } from './motifs/TraditionalMotifs';
+import { LotusMotif } from './motifs/TraditionalMotifs';
 
 export const CountdownTimer = () => {
   const [timeLeft, setTimeLeft] = useState({
@@ -62,15 +61,6 @@ export const CountdownTimer = () => {
         <div className="row justify-content-center">
           <div className="col-12 col-md-10 col-lg-8">
             <div className="py-2 px-2 text-center position-relative" data-reveal="right-to-bottom">
-              {/* Header */}
-              <div className="d-flex align-items-center justify-content-center gap-2 mb-1">
-                <Sparkles size={14} className="text-gold-antique" />
-                <span className="font-royal text-gold-deep fw-bold text-uppercase letter-spacing-2" style={{ fontSize: '0.68rem' }}>
-                  Counting Down To The Auspicious Moment
-                </span>
-                <Sparkles size={14} className="text-gold-antique" />
-              </div>
-
               <h3 className="font-decorative text-maroon-royal fs-5 mb-1">
                 Auspicious Muhurtham
               </h3>
