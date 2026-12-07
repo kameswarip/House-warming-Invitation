@@ -1,10 +1,5 @@
 import React from 'react';
 import { invitationConfig } from '../config/invitationConfig';
-import {
-  LotusMotif,
-  DiyaMotif,
-  KalashMotif
-} from './motifs/TraditionalMotifs';
 import { ChevronUp, Heart, Share2 } from 'lucide-react';
 
 export const FooterSection = ({ onShareClick }) => {
@@ -15,13 +10,6 @@ export const FooterSection = ({ onShareClick }) => {
   return (
     <footer className="footer-section pt-4 pb-3 position-relative" style={{ background: 'var(--maroon-gradient)' }}>
       <div className="container text-center pt-2" data-reveal="up-to-bottom">
-        {/* Sacred Kalash & Diyas */}
-        <div className="d-flex justify-content-center align-items-center gap-4 mb-3">
-          <DiyaMotif size={42} />
-          <KalashMotif size={64} />
-          <DiyaMotif size={42} />
-        </div>
-
         {/* Warm Cartoon Family Portrait */}
         <div className="my-3 mx-auto px-2" style={{ maxWidth: '460px' }}>
           <div className="royal-portrait-frame">
