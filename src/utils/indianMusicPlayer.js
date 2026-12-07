@@ -1,10 +1,10 @@
 /**
- * Auspicious Indian Classical Music Engine (Raga Hamsadhwani)
- * Synthesizes a warm Bansuri flute melody over a soothing Tanpura drone
- * using the Web Audio API — 100% reliable with zero external network dependencies.
+ * Pleasant Lord Ganesha (Vinayakudu) Music Engine
+ * Plays "Vatapi Ganapatim Bhaje" in Raga Hamsadhwani on a warm Bansuri Flute
+ * with soft Tanpura drone and gentle temple chime accents via Web Audio API.
  */
 
-// D Major / Raga Hamsadhwani frequencies (Sa = D4 = 293.66 Hz)
+// Raga Hamsadhwani frequencies (Sa = D4 = 293.66 Hz)
 const NOTES = {
   P_LOW: 220.0,   // Mandra Pa (A3)
   N_LOW: 277.18,  // Mandra Ni (C#4)
@@ -18,20 +18,30 @@ const NOTES = {
   G_HIGH: 739.99, // Tara Ga (F#5)
 };
 
-// Graceful traditional Raga Hamsadhwani phrases: [freq | null (rest), durationBeats]
-const MELODY_PHRASES = [
-  // Opening invocation
-  [NOTES.S, 1.5], [NOTES.R, 0.75], [NOTES.G, 1.25], [NOTES.P, 1.5], [null, 0.75],
-  [NOTES.G, 0.75], [NOTES.P, 0.75], [NOTES.N, 1.25], [NOTES.S_HIGH, 2.0], [null, 1.0],
-  // Ascending & descending alaap
-  [NOTES.S_HIGH, 1.0], [NOTES.N, 0.75], [NOTES.P, 1.0], [NOTES.G, 0.75], [NOTES.R, 0.75], [NOTES.S, 1.75], [null, 0.75],
-  [NOTES.P_LOW, 1.0], [NOTES.N_LOW, 0.75], [NOTES.S, 1.5], [NOTES.R, 0.75], [NOTES.G, 1.5], [null, 0.75],
-  // Upper octave flourish
-  [NOTES.G, 0.75], [NOTES.P, 0.75], [NOTES.N, 1.0], [NOTES.S_HIGH, 1.25], [NOTES.R_HIGH, 1.0], [NOTES.S_HIGH, 1.5], [null, 0.75],
-  [NOTES.G_HIGH, 1.0], [NOTES.R_HIGH, 0.75], [NOTES.S_HIGH, 1.25], [NOTES.N, 1.0], [NOTES.P, 1.75], [null, 1.0],
-  // Gentle resolution
-  [NOTES.P, 1.0], [NOTES.G, 0.75], [NOTES.R, 0.75], [NOTES.G, 1.0], [NOTES.P, 1.25],
-  [NOTES.G, 0.75], [NOTES.R, 0.75], [NOTES.S, 2.5], [null, 1.5],
+// "Vatapi Ganapatim Bhaje" (Raga Hamsadhwani) melody phrases: [freq | null, beats, chime?]
+const VATAPI_MELODY = [
+  // Pallavi: Vatapi Ganapatim Bhajeham
+  [NOTES.G, 1.5, true], [NOTES.P, 0.75], [NOTES.G, 0.5], [NOTES.R, 0.5], [NOTES.S, 1.25],
+  [NOTES.N_LOW, 0.75], [NOTES.P_LOW, 0.75], [NOTES.S, 1.5], [null, 0.5],
+
+  [NOTES.S, 0.75], [NOTES.R, 0.75], [NOTES.G, 1.0], [NOTES.P, 1.0],
+  [NOTES.N, 0.75], [NOTES.P, 0.75], [NOTES.G, 1.0], [NOTES.R, 0.75], [NOTES.S, 1.5], [null, 0.75],
+
+  // Varanasyam Varapradam Sri
+  [NOTES.G, 0.75, true], [NOTES.P, 0.75], [NOTES.N, 1.0], [NOTES.S_HIGH, 1.5],
+  [NOTES.S_HIGH, 0.75], [NOTES.N, 0.75], [NOTES.P, 1.0], [NOTES.N, 0.75], [NOTES.S_HIGH, 1.25], [null, 0.5],
+
+  // Anupallavi: Bhuta Sangha Sevita Caranam
+  [NOTES.S_HIGH, 0.75], [NOTES.R_HIGH, 0.75], [NOTES.G_HIGH, 1.0], [NOTES.R_HIGH, 0.75], [NOTES.S_HIGH, 0.75],
+  [NOTES.N, 1.0], [NOTES.P, 0.75], [NOTES.G, 0.75], [NOTES.P, 1.25], [null, 0.5],
+
+  // Bhuta Bhautika Prapanca Bharanam
+  [NOTES.G, 0.75, true], [NOTES.P, 0.75], [NOTES.N, 1.0], [NOTES.P, 0.75], [NOTES.G, 0.75],
+  [NOTES.R, 0.75], [NOTES.G, 0.75], [NOTES.S, 1.5], [null, 0.75],
+
+  // Gentle devotional resolution
+  [NOTES.P_LOW, 0.75], [NOTES.N_LOW, 0.75], [NOTES.S, 1.0], [NOTES.R, 0.75],
+  [NOTES.G, 0.75], [NOTES.P, 1.25], [NOTES.G, 0.75], [NOTES.R, 0.75], [NOTES.S, 2.25], [null, 1.25],
 ];
 
 class IndianMusicPlayer {
@@ -54,16 +64,16 @@ class IndianMusicPlayer {
     this.masterGain.gain.value = 0.0001;
     this.masterGain.connect(this.ctx.destination);
 
-    // Warm temple-hall echo / reverb network
+    // Soft temple-hall echo / reverb network
     const delay = this.ctx.createDelay(1.0);
     delay.delayTime.value = 0.36;
 
     const feedback = this.ctx.createGain();
-    feedback.gain.value = 0.32;
+    feedback.gain.value = 0.3;
 
     const dampFilter = this.ctx.createBiquadFilter();
     dampFilter.type = 'lowpass';
-    dampFilter.frequency.value = 1400;
+    dampFilter.frequency.value = 1350;
 
     this.reverbSend = this.ctx.createGain();
     this.reverbSend.gain.value = 0.28;
@@ -78,9 +88,9 @@ class IndianMusicPlayer {
   _startTanpuraDrone() {
     this._stopDrone();
     const droneFreqs = [
-      { freq: 146.83, gain: 0.042 }, // D3 (Mandra Sa)
-      { freq: 220.0, gain: 0.028 },  // A3 (Mandra Pa)
-      { freq: 293.66, gain: 0.022 }, // D4 (Madhya Sa)
+      { freq: 146.83, gain: 0.036 }, // D3 (Mandra Sa)
+      { freq: 220.0, gain: 0.024 },  // A3 (Mandra Pa)
+      { freq: 293.66, gain: 0.018 }, // D4 (Madhya Sa)
     ];
 
     droneFreqs.forEach(({ freq, gain }, idx) => {
@@ -90,16 +100,15 @@ class IndianMusicPlayer {
 
       const filter = this.ctx.createBiquadFilter();
       filter.type = 'lowpass';
-      filter.frequency.value = 720;
+      filter.frequency.value = 680;
 
       const droneGain = this.ctx.createGain();
       droneGain.gain.value = gain;
 
-      // Subtle breathing LFO
       const lfo = this.ctx.createOscillator();
       lfo.frequency.value = 0.14 + idx * 0.05;
       const lfoGain = this.ctx.createGain();
-      lfoGain.gain.value = gain * 0.22;
+      lfoGain.gain.value = gain * 0.2;
       lfo.connect(lfoGain);
       lfoGain.connect(droneGain.gain);
 
@@ -125,11 +134,30 @@ class IndianMusicPlayer {
     this.droneNodes = [];
   }
 
+  _playSoftTempleChime() {
+    if (!this.ctx || !this.isPlaying) return;
+    const now = this.ctx.currentTime;
+    const osc = this.ctx.createOscillator();
+    osc.type = 'sine';
+    osc.frequency.setValueAtTime(1760, now); // Soft A6 chime
+
+    const gain = this.ctx.createGain();
+    gain.gain.setValueAtTime(0.0001, now);
+    gain.gain.linearRampToValueAtTime(0.018, now + 0.02);
+    gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.85);
+
+    osc.connect(gain);
+    gain.connect(this.masterGain);
+    gain.connect(this.reverbSend);
+
+    osc.start(now);
+    osc.stop(now + 0.9);
+  }
+
   _playFluteNote(freq, durationSec) {
     if (!this.ctx || !this.isPlaying) return;
     const now = this.ctx.currentTime;
 
-    // Fundamental + soft 2nd harmonic for warm Bansuri tone
     const osc1 = this.ctx.createOscillator();
     osc1.type = 'sine';
     osc1.frequency.setValueAtTime(freq, now);
@@ -139,28 +167,27 @@ class IndianMusicPlayer {
     osc2.frequency.setValueAtTime(freq * 2, now);
 
     const harmGain = this.ctx.createGain();
-    harmGain.gain.value = 0.14;
+    harmGain.gain.value = 0.12;
 
-    // Gentle breath vibrato
     const vibrato = this.ctx.createOscillator();
-    vibrato.frequency.value = 4.6;
+    vibrato.frequency.value = 4.4;
     const vibDepth = this.ctx.createGain();
     vibDepth.gain.setValueAtTime(0, now);
-    vibDepth.gain.linearRampToValueAtTime(freq * 0.008, now + Math.min(0.35, durationSec * 0.4));
+    vibDepth.gain.linearRampToValueAtTime(freq * 0.007, now + Math.min(0.3, durationSec * 0.4));
     vibrato.connect(vibDepth);
     vibDepth.connect(osc1.frequency);
 
     const filter = this.ctx.createBiquadFilter();
     filter.type = 'lowpass';
-    filter.frequency.value = 1750;
+    filter.frequency.value = 1600;
 
     const env = this.ctx.createGain();
-    const attack = Math.min(0.16, durationSec * 0.25);
-    const release = Math.min(0.35, durationSec * 0.35);
+    const attack = Math.min(0.15, durationSec * 0.25);
+    const release = Math.min(0.32, durationSec * 0.35);
 
     env.gain.setValueAtTime(0.0001, now);
-    env.gain.linearRampToValueAtTime(0.14, now + attack);
-    env.gain.setValueAtTime(0.13, now + Math.max(attack, durationSec - release));
+    env.gain.linearRampToValueAtTime(0.13, now + attack);
+    env.gain.setValueAtTime(0.12, now + Math.max(attack, durationSec - release));
     env.gain.exponentialRampToValueAtTime(0.0001, now + durationSec);
 
     osc1.connect(filter);
@@ -183,15 +210,18 @@ class IndianMusicPlayer {
 
   _scheduleNextNote() {
     if (!this.isPlaying) return;
-    const [freq, beats] = MELODY_PHRASES[this.phraseIndex];
-    const beatSec = 0.62; // ~96 BPM calm auspicious tempo
+    const [freq, beats, chime] = VATAPI_MELODY[this.phraseIndex];
+    const beatSec = 0.56;
     const durationSec = beats * beatSec;
 
+    if (chime) {
+      this._playSoftTempleChime();
+    }
     if (freq) {
-      this._playFluteNote(freq, durationSec * 0.95);
+      this._playFluteNote(freq, durationSec * 0.94);
     }
 
-    this.phraseIndex = (this.phraseIndex + 1) % MELODY_PHRASES.length;
+    this.phraseIndex = (this.phraseIndex + 1) % VATAPI_MELODY.length;
     this.schedulerTimer = setTimeout(() => {
       this._scheduleNextNote();
     }, durationSec * 1000);
