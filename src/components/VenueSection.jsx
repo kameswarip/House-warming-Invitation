@@ -54,11 +54,11 @@ export const VenueSection = () => {
 
         <div className="row g-4 align-items-stretch justify-content-center">
           {/* Address Information (Card-Free) */}
-          <div className="col-12 col-lg-5" data-reveal="up-to-bottom" data-reveal-delay="1">
+          <div className="col-12 col-lg-5 text-center text-lg-start" data-reveal="up-to-bottom" data-reveal-delay="1">
             <div className="h-100 py-2 px-2 px-md-3 d-flex flex-column justify-content-between position-relative">
 
               <div>
-                <div className="d-inline-flex p-3 rounded-circle bg-warning bg-opacity-25 text-warning-emphasis mb-3">
+                <div className="d-inline-flex p-3 rounded-circle bg-warning bg-opacity-25 text-warning-emphasis mb-3 mx-auto mx-lg-0">
                   <MapPin size={32} className="text-maroon-royal" />
                 </div>
 

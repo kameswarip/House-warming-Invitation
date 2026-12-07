@@ -127,7 +127,7 @@ export const EventDetails = () => {
                 {getRitualIcon(ritual.icon)}
               </div>
 
-              <div className="d-flex flex-column flex-sm-row align-items-start gap-3">
+              <div className="d-flex flex-column flex-sm-row align-items-start align-items-sm-center gap-3">
                 {ritual.image && (
                   <img
                     src={`${import.meta.env.BASE_URL}${ritual.image}`}

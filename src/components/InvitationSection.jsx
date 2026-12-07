@@ -134,10 +134,10 @@ export const InvitationSection = () => {
                 </div>
 
                 {/* Auspicious Date & Muhurtham Hairline Strip */}
-                <div className="row g-0 justify-content-center mt-2 royal-date-strip mx-auto text-center text-md-start" style={{ maxWidth: '680px' }}>
+                <div className="row g-0 align-items-center justify-content-center mt-2 royal-date-strip mx-auto text-center" style={{ maxWidth: '700px' }}>
                   <div className="col-12 col-md-6 py-2 px-3">
-                    <div className="d-flex align-items-center justify-content-center justify-content-md-start gap-3">
-                      <Calendar size={22} className="text-gold-deep flex-shrink-0" />
+                    <div className="d-flex flex-column align-items-center gap-1">
+                      <Calendar size={20} className="text-gold-deep" />
                       <div>
                         <div className="small text-muted font-sans text-uppercase" style={{ fontSize: '0.7rem', letterSpacing: '0.1em' }}>
                           Auspicious Date
@@ -153,8 +153,8 @@ export const InvitationSection = () => {
                   </div>
 
                   <div className="col-12 col-md-6 py-2 px-3 royal-date-divider">
-                    <div className="d-flex align-items-center justify-content-center justify-content-md-start gap-3">
-                      <Clock size={22} className="text-gold-deep flex-shrink-0" />
+                    <div className="d-flex flex-column align-items-center gap-1">
+                      <Clock size={20} className="text-gold-deep" />
                       <div>
                         <div className="small text-muted font-sans text-uppercase" style={{ fontSize: '0.7rem', letterSpacing: '0.1em' }}>
                           Auspicious Muhurtham
