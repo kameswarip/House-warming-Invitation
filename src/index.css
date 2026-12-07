@@ -811,6 +811,13 @@ body {
   position: relative;
 }
 
+.hosts-single-line {
+  white-space: nowrap;
+  font-size: clamp(0.56rem, 2.45vw, 1.35rem);
+  letter-spacing: 0.01em;
+  line-height: 1.35;
+}
+
 .royal-hairline-band {
   border-top: 1px solid rgba(212, 175, 55, 0.45);
   border-bottom: 1px solid rgba(212, 175, 55, 0.45);
@@ -1205,10 +1212,6 @@ body {
 
   .royal-hairline-band .font-script {
     font-size: 1.3rem !important;
-  }
-
-  .royal-hairline-band h3 {
-    font-size: 1.05rem !important;
   }
 
   .countdown-minimal-row {

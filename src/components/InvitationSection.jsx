@@ -103,14 +103,7 @@ export const InvitationSection = () => {
                   <div className="font-script fs-3 text-gold-deep mb-1">
                     Warmly Hosted By
                   </div>
-                  <h3
-                    className="font-royal text-maroon-royal fw-bold mb-1"
-                    style={{
-                      whiteSpace: 'nowrap',
-                      fontSize: 'clamp(0.72rem, 2.3vw, 1.35rem)',
-                      letterSpacing: '0.02em'
-                    }}
-                  >
+                  <h3 className="font-royal text-maroon-royal fw-bold mb-1 hosts-single-line">
                     {invitationConfig.family.hosts}
                   </h3>
                   <div className="font-telugu text-gold-deep fw-semibold fs-6 mb-3">
