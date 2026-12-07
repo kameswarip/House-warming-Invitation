@@ -97,11 +97,11 @@ export const invitationConfig = {
     state: "Andhra Pradesh",
     pincode: "531001",
     fullAddress: "Medapati Residency, Near Sri Nookambika Ammavari Temple Road, Anakapalli, Andhra Pradesh - 531001",
-    googleMapsUrl: "https://maps.google.com/?q=Anakapalli,Andhra+Pradesh+531001",
-    googleMapsEmbedUrl: "https://maps.google.com/maps?q=Anakapalli,Andhra+Pradesh&hl=en&z=14&output=embed",
+    googleMapsUrl: "https://maps.google.com/?q=17.685861,82.993167",
+    googleMapsEmbedUrl: "https://maps.google.com/maps?q=17.685861,82.993167&hl=en&z=16&output=embed",
     coordinates: {
-      lat: 17.6896,
-      lng: 83.0024,
+      lat: 17.685861,
+      lng: 82.993167,
     },
   },
 

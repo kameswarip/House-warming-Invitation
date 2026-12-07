@@ -152,7 +152,7 @@ export const VenueSection = () => {
               <div className="ratio ratio-16x9 flex-grow-1 rounded-bottom-3 overflow-hidden border border-cream-border">
                 <iframe
                   title="Venue Google Maps Location"
-                  src="https://maps.google.com/maps?q=17.6896,83.0024&hl=en&z=14&output=embed"
+                  src={invitationConfig.venue.googleMapsEmbedUrl}
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
