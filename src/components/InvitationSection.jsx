@@ -141,18 +141,14 @@ export const InvitationSection = () => {
 
                   <div className="gold-divider-line my-2 mx-auto" style={{ width: '60%' }} />
 
-                  {/* Children & Extended Family */}
+                  {/* Extended Family */}
                   <div className="mt-2">
                     <span className="font-sans small text-muted d-block text-uppercase letter-spacing-1">
                       Together With
                     </span>
                     <span className="font-royal text-maroon-dark fw-bold fs-6">
-                      {invitationConfig.family.children}
+                      {invitationConfig.family.familySignature}
                     </span>
-                  </div>
-
-                  <div className="mt-2 text-muted small font-royal fst-italic">
-                    & {invitationConfig.family.familySignature}
                   </div>
                 </div>
 

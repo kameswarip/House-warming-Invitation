@@ -19,7 +19,6 @@ export const invitationConfig = {
   family: {
     hosts: "Medapati Sri Uma Maheswarrao & Smt. Annapurna",
     hostsTelugu: "మేడపాటి శ్రీ ఉమామహేశ్వరరావు & శ్రీమతి అన్నపూర్ణ",
-    children: "Anil Kumar & Saranya",
     elders: "With the Sacred Blessings of Medapati Family Elders",
     familySignature: "Medapati Family, Near & Dear",
   },
