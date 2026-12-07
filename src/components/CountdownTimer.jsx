@@ -60,7 +60,7 @@ export const CountdownTimer = () => {
       <div className="container">
         <div className="row justify-content-center">
           <div className="col-12 col-md-10 col-lg-8">
-            <div className="py-2 px-2 text-center position-relative" data-reveal="right-to-bottom">
+            <div className="py-2 px-2 text-center position-relative" data-reveal="left-to-right">
               {timeLeft.isCompleted ? (
                 <div className="py-3 royal-hairline-band my-2">
                   <LotusMotif size={44} className="mb-2" />

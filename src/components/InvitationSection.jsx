@@ -12,9 +12,9 @@ export const InvitationSection = () => {
         <div className="row justify-content-center">
           <div className="col-12 col-lg-10 col-xl-9">
             {/* Seamless Royal Scroll Hero (Card-Free) */}
-            <div className="royal-scroll-container px-2 px-sm-4 px-md-5 py-1 position-relative text-center" data-reveal="up-to-bottom">
+            <div className="royal-scroll-container px-2 px-sm-4 px-md-5 py-1 position-relative text-center">
                 {/* Top Lord Ganesha Illustration with Divine Aura & Sparkles */}
-                <div className="text-center mt-0 mb-2">
+                <div className="text-center mt-0 mb-2" data-reveal="top-to-bottom">
                   <div className="ganesha-divine-stage">
                     <div className="ganesha-radiant-glow" />
                     <div className="ganesha-sunburst-rays" />
@@ -90,7 +90,7 @@ export const InvitationSection = () => {
                 </div>
 
                 {/* Sacred Cow & Calf Entering the New Home (Go Pravesham) */}
-                <div className="my-3 mx-auto" style={{ maxWidth: '380px' }}>
+                <div className="my-3 mx-auto" style={{ maxWidth: '380px' }} data-reveal="left-to-right">
                   <div className="royal-portrait-frame">
                     <img
                       src={`${import.meta.env.BASE_URL}go-pravesham.jpg`}
@@ -123,7 +123,8 @@ export const InvitationSection = () => {
 
                 {/* Host Family Presentation Band (Card-Free Hairline) */}
                 <div className="royal-hairline-band py-3 px-2 px-sm-3 my-2 mx-auto"
-                     style={{ maxWidth: '720px' }}>
+                     style={{ maxWidth: '720px' }}
+                     data-reveal="top-to-bottom">
                   <div className="font-script text-gold-deep mb-1" style={{ fontSize: '0.88rem', letterSpacing: '0.08em', textTransform: 'uppercase', fontWeight: 600 }}>
                     Warmly Hosted By
                   </div>
@@ -148,7 +149,7 @@ export const InvitationSection = () => {
                 </div>
 
                 {/* Auspicious Date & Muhurtham Hairline Strip */}
-                <div className="row g-0 align-items-center justify-content-center mt-2 royal-date-strip mx-auto text-center" style={{ maxWidth: '700px' }}>
+                <div className="row g-0 align-items-center justify-content-center mt-2 royal-date-strip mx-auto text-center" style={{ maxWidth: '700px' }} data-reveal="left-to-right">
                   <div className="col-12 col-md-6 py-2 px-3">
                     <div className="d-flex flex-column align-items-center gap-1">
                       <Calendar size={20} className="text-gold-deep" />

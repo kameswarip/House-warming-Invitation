@@ -9,7 +9,7 @@ export const FooterSection = ({ onShareClick }) => {
 
   return (
     <footer className="footer-section pt-4 pb-3 position-relative" style={{ background: 'var(--maroon-gradient)' }}>
-      <div className="container text-center pt-2" data-reveal="up-to-bottom">
+      <div className="container text-center pt-2" data-reveal="top-to-bottom">
         {/* Warm Cartoon Family Portrait */}
         <div className="my-3 mx-auto px-2" style={{ maxWidth: '460px' }}>
           <div className="royal-portrait-frame">

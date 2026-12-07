@@ -73,7 +73,7 @@ export const EventDetails = () => {
     <section id="rituals" className="event-details-section py-3">
       <div className="container">
         {/* Section Heading */}
-        <div className="text-center mb-2" data-reveal="up-to-bottom">
+        <div className="text-center mb-2" data-reveal="top-to-bottom">
           <div className="d-flex align-items-center justify-content-center gap-2 mb-2">
             <LotusMotif size={24} />
             <span className="font-royal text-gold-deep small fw-bold text-uppercase letter-spacing-2">
@@ -113,7 +113,7 @@ export const EventDetails = () => {
             <div
               key={index}
               className={`sacred-timeline-item ${ritual.isMuhurtham ? 'is-muhurtham' : ''}`}
-              data-reveal={index % 2 === 0 ? 'up-to-bottom' : 'right-to-bottom'}
+              data-reveal={index % 2 === 0 ? 'left-to-right' : 'top-to-bottom'}
               data-reveal-delay={(index % 3) + 1}
             >
               <div className="sacred-timeline-node">
@@ -136,21 +136,20 @@ export const EventDetails = () => {
                   />
                 )}
                 <div className="flex-grow-1">
-                  <div className="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-1">
-                    <span className="font-royal fw-bold text-maroon-royal" style={{ fontSize: '0.95rem', letterSpacing: '0.04em' }}>
-                      {ritual.time}
-                    </span>
-                    {ritual.isMuhurtham && (
-                      <span className="font-royal fw-bold text-uppercase text-gold-antique" style={{ fontSize: '0.72rem', letterSpacing: '0.08em' }}>
-                        ★ Main Muhurtham
-                      </span>
-                    )}
-                    {ritual.isFeast && (
-                      <span className="font-royal fw-bold text-uppercase text-success" style={{ fontSize: '0.72rem', letterSpacing: '0.08em' }}>
-                        ★ Maha Prasadam
-                      </span>
-                    )}
-                  </div>
+                  {(ritual.isMuhurtham || ritual.isFeast) && (
+                    <div className="mb-1">
+                      {ritual.isMuhurtham && (
+                        <span className="font-royal fw-bold text-uppercase text-gold-antique" style={{ fontSize: '0.72rem', letterSpacing: '0.08em' }}>
+                          ★ Main Muhurtham
+                        </span>
+                      )}
+                      {ritual.isFeast && (
+                        <span className="font-royal fw-bold text-uppercase text-success" style={{ fontSize: '0.72rem', letterSpacing: '0.08em' }}>
+                          ★ Maha Prasadam
+                        </span>
+                      )}
+                    </div>
+                  )}
 
                   <h4 className="font-royal fw-bold text-maroon-dark fs-5 mb-1">
                     {ritual.title}
@@ -165,7 +164,7 @@ export const EventDetails = () => {
         </div>
 
         {/* Traditional Lunch Feast Highlight (Hairline Band) */}
-        <div className="mt-3 py-3 px-3 royal-hairline-band text-center mx-auto" style={{ maxWidth: '750px' }} data-reveal="up-to-bottom">
+        <div className="mt-3 py-3 px-3 royal-hairline-band text-center mx-auto" style={{ maxWidth: '750px' }} data-reveal="left-to-right">
           <div className="d-flex justify-content-center mb-2">
             <Utensils size={32} className="text-gold-antique" />
           </div>

@@ -36,7 +36,7 @@ export const VenueSection = () => {
     <section id="venue" className="venue-section py-3">
       <div className="container" style={{ maxWidth: '820px' }}>
         {/* Section Title */}
-        <div className="text-center mb-2" data-reveal="up-to-bottom">
+        <div className="text-center mb-2" data-reveal="top-to-bottom">
           <div className="d-flex align-items-center justify-content-center gap-2 mb-1">
             <LotusMotif size={16} />
             <span className="font-royal text-gold-deep fw-bold text-uppercase letter-spacing-2" style={{ fontSize: '0.7rem' }}>
@@ -54,7 +54,7 @@ export const VenueSection = () => {
 
         <div className="row g-4 align-items-stretch justify-content-center">
           {/* Address Information (Card-Free) */}
-          <div className="col-12 col-lg-5 text-center text-lg-start" data-reveal="up-to-bottom" data-reveal-delay="1">
+          <div className="col-12 col-lg-5 text-center text-lg-start" data-reveal="left-to-right" data-reveal-delay="1">
             <div className="h-100 py-2 px-2 px-md-3 d-flex flex-column justify-content-between position-relative">
 
               <div>
@@ -80,9 +80,11 @@ export const VenueSection = () => {
                   <p className="font-sans text-muted mb-1">
                     {invitationConfig.venue.street}
                   </p>
-                  <p className="font-sans text-muted mb-1">
-                    <strong className="text-dark">Landmark:</strong> {invitationConfig.venue.landmark}
-                  </p>
+                  {invitationConfig.venue.landmark && (
+                    <p className="font-sans text-muted mb-1">
+                      <strong className="text-dark">Landmark:</strong> {invitationConfig.venue.landmark}
+                    </p>
+                  )}
                   <p className="font-sans text-dark fw-semibold mb-0">
                     {invitationConfig.venue.city}, {invitationConfig.venue.state} - {invitationConfig.venue.pincode}
                   </p>
@@ -94,7 +96,7 @@ export const VenueSection = () => {
                     <Car size={16} />
                     <span>Valet & Guest Parking Available</span>
                   </div>
-                  Dedicated parking space is arranged for all guests near the residence in Anakapalli.
+                  Dedicated parking space is arranged for all guests near the residence in Anakapalle.
                 </div>
               </div>
 
@@ -132,7 +134,7 @@ export const VenueSection = () => {
           </div>
 
           {/* Interactive Google Map Embed (Frameless) */}
-          <div className="col-12 col-lg-7" data-reveal="right-to-bottom" data-reveal-delay="2">
+          <div className="col-12 col-lg-7" data-reveal="top-to-bottom" data-reveal-delay="2">
             <div className="royal-map-frame h-100 position-relative d-flex flex-column bg-white">
               <div className="d-flex align-items-center justify-content-between p-2 px-3 bg-light rounded-top-3 border-bottom border-warning-subtle">
                 <span className="font-royal small fw-bold text-maroon-royal d-flex align-items-center gap-2">
