@@ -112,9 +112,6 @@ export const InvitationSection = () => {
                       }}
                     />
                   </div>
-                  <div className="font-telugu text-gold-deep small mt-2 fw-semibold">
-                    ॥ శుభ గో ప్రవేశం • Sacred Go Pravesham ॥
-                  </div>
                 </div>
 
                 {/* Warm Invitation Note */}
