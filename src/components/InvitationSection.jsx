@@ -59,16 +59,37 @@ export const InvitationSection = () => {
 
                 {/* Main Invitation Title */}
                 <div className="invitation-main-title my-2">
-                  <span className="font-script fs-2 text-gold-antique d-block">
+                  <span
+                    className="text-gold-antique d-block mb-1"
+                    style={{
+                      fontSize: 'clamp(0.8rem, 2.2vw, 1.05rem)',
+                      fontWeight: 500,
+                      letterSpacing: '0.02em',
+                      opacity: 0.95
+                    }}
+                  >
                     We cordially invite you and your family to
                   </span>
-                  <h1 className="font-decorative gold-text-metallic fs-2 fs-md-1 my-1 fw-bold text-uppercase">
-                    {invitationConfig.sacred.ceremonyTitle}
+                  <h1
+                    className="font-decorative gold-text-metallic my-1 fw-bold text-uppercase"
+                    style={{
+                      fontSize: 'clamp(1.22rem, 3.8vw, 2.1rem)',
+                      lineHeight: 1.28,
+                      letterSpacing: '0.03em'
+                    }}
+                  >
+                    Gruha Pravesham &amp;&nbsp;Shankusthapanam
                   </h1>
-                  <h2 className="font-telugu text-maroon-royal fs-4 fw-bold mb-1">
-                    {invitationConfig.sacred.ceremonyTeluguTitle}
+                  <h2
+                    className="font-telugu text-maroon-royal fw-bold mb-1"
+                    style={{
+                      fontSize: 'clamp(0.95rem, 2.6vw, 1.25rem)',
+                      lineHeight: 1.4
+                    }}
+                  >
+                    నూతన గృహప్రవేశం &amp;&nbsp;శంకుస్థాపన మహోత్సవం
                   </h2>
-                  <p className="font-editorial text-muted fs-6 mb-2">
+                  <p className="font-editorial text-muted mb-2" style={{ fontSize: 'clamp(0.78rem, 2vw, 0.95rem)' }}>
                     ({invitationConfig.sacred.ceremonySubtitle})
                   </p>
                 </div>
