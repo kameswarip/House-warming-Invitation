@@ -100,7 +100,7 @@ export const InvitationSection = () => {
                 {/* Host Family Presentation Band (Card-Free Hairline) */}
                 <div className="royal-hairline-band py-3 px-2 px-sm-3 my-2 mx-auto"
                      style={{ maxWidth: '720px' }}>
-                  <div className="font-script fs-3 text-gold-deep mb-1">
+                  <div className="font-script text-gold-deep mb-1" style={{ fontSize: '0.88rem', letterSpacing: '0.08em', textTransform: 'uppercase', fontWeight: 600 }}>
                     Warmly Hosted By
                   </div>
                   <h3 className="font-royal text-maroon-royal fw-bold mb-1 hosts-single-line">
