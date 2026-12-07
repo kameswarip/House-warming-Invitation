@@ -104,13 +104,6 @@ export const EventDetails = () => {
               <CalendarPlus size={16} />
               <span>Add to Google Calendar</span>
             </a>
-            <button
-              onClick={downloadIcsFile}
-              className="btn btn-sm btn-royal-outline rounded-pill px-3 py-2 d-inline-flex align-items-center gap-2"
-            >
-              <Calendar size={16} />
-              <span>Download iCal / Outlook</span>
-            </button>
           </div>
         </div>
 
