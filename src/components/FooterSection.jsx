@@ -53,12 +53,9 @@ export const FooterSection = ({ onShareClick }) => {
 
         {/* Thank You Note */}
         <div className="px-3 my-3">
-          <span className="font-script fs-2 text-warning d-block">
+          <span className="font-script fs-5 text-warning d-block">
             Your presence will make our celebration more special
           </span>
-          <p className="font-sans text-light small mx-auto my-2" style={{ maxWidth: '600px', opacity: '0.9' }}>
-            {invitationConfig.footer.closingMessage}
-          </p>
         </div>
 
         {/* Sign-off */}
