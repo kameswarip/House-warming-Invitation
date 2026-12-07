@@ -173,10 +173,10 @@ export const EventDetails = () => {
             Maha Prasadam & Traditional Feast
           </h3>
           <div className="font-telugu text-gold-deep fw-bold fs-6 mb-2">
-            ఆశీర్వచనం మరియు సాంప్రదాయ అరటి ఆకు విందు భోజనం
+            ఆశీర్వచనం మరియు సాంప్రదాయ విందు భోజనం
           </div>
           <p className="font-sans text-muted small px-md-4 mb-2">
-            Please join us for the grand South Indian feast served on traditional banana leaves with divine temple delicacies from <strong>12:30 PM onwards</strong>.
+            Please join us for the grand traditional South Indian feast with divine delicacies from <strong>12:30 PM onwards</strong>.
           </p>
           <div className="font-script fs-4 text-maroon-royal">
             Your blessings and presence are our honor.
