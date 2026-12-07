@@ -114,7 +114,15 @@ export const InvitationSection = () => {
                 </div>
 
                 {/* Warm Invitation Note */}
-                <p className="font-sans text-muted lead fs-6 px-2 px-md-5 mx-auto mb-3" style={{ maxWidth: '680px' }}>
+                <p
+                  className="font-sans text-muted px-0 px-md-4 mx-auto mb-3"
+                  style={{
+                    maxWidth: '620px',
+                    fontSize: 'clamp(0.82rem, 2.2vw, 1rem)',
+                    lineHeight: 1.6,
+                    textWrap: 'balance'
+                  }}
+                >
                   {invitationConfig.sacred.invitationNote}
                 </p>
 
