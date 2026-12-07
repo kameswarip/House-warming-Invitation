@@ -846,11 +846,11 @@ body {
 .countdown-minimal-row {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  max-width: 640px;
+  max-width: 440px;
   margin: 0 auto;
   border-top: 1px solid rgba(212, 175, 55, 0.45);
   border-bottom: 1px solid rgba(212, 175, 55, 0.45);
-  padding: 0.75rem 0;
+  padding: 0.45rem 0;
   background: linear-gradient(
     90deg,
     transparent,
