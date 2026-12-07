@@ -49,7 +49,14 @@ export const FooterSection = ({ onShareClick, onPrintClick }) => {
           <div className="font-sans small text-warning text-uppercase letter-spacing-1">
             {invitationConfig.footer.gratitude}
           </div>
-          <h4 className="font-royal text-white fs-4 fw-bold mt-1">
+          <h4
+            className="font-royal text-white fw-bold mt-1"
+            style={{
+              whiteSpace: 'nowrap',
+              fontSize: 'clamp(0.72rem, 2.3vw, 1.35rem)',
+              letterSpacing: '0.02em'
+            }}
+          >
             {invitationConfig.family.hosts}
           </h4>
           <div className="font-telugu small" style={{ color: '#F6D983' }}>

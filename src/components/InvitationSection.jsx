@@ -1,6 +1,5 @@
 import React from 'react';
 import {
-  KalashMotif,
   LotusMotif,
   DiyaMotif,
   RangoliDivider
@@ -74,11 +73,6 @@ export const InvitationSection = () => {
                   </p>
                 </div>
 
-                {/* Central Kalash Motif */}
-                <div className="d-flex justify-content-center my-2">
-                  <KalashMotif size={56} />
-                </div>
-
                 {/* Sacred Cow & Calf Entering the New Home (Go Pravesham) */}
                 <div className="my-3 mx-auto" style={{ maxWidth: '380px' }}>
                   <img
@@ -104,12 +98,19 @@ export const InvitationSection = () => {
                 </p>
 
                 {/* Host Family Presentation Band (Card-Free Hairline) */}
-                <div className="royal-hairline-band py-3 px-3 my-2 mx-auto"
-                     style={{ maxWidth: '640px' }}>
+                <div className="royal-hairline-band py-3 px-2 px-sm-3 my-2 mx-auto"
+                     style={{ maxWidth: '720px' }}>
                   <div className="font-script fs-3 text-gold-deep mb-1">
                     Warmly Hosted By
                   </div>
-                  <h3 className="font-royal text-maroon-royal fs-4 fs-md-3 fw-bold mb-1">
+                  <h3
+                    className="font-royal text-maroon-royal fw-bold mb-1"
+                    style={{
+                      whiteSpace: 'nowrap',
+                      fontSize: 'clamp(0.72rem, 2.3vw, 1.35rem)',
+                      letterSpacing: '0.02em'
+                    }}
+                  >
                     {invitationConfig.family.hosts}
                   </h3>
                   <div className="font-telugu text-gold-deep fw-semibold fs-6 mb-3">
