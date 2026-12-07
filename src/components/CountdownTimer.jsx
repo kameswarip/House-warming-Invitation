@@ -61,13 +61,6 @@ export const CountdownTimer = () => {
         <div className="row justify-content-center">
           <div className="col-12 col-md-10 col-lg-8">
             <div className="py-2 px-2 text-center position-relative" data-reveal="right-to-bottom">
-              <h3 className="font-decorative text-maroon-royal fs-5 mb-1">
-                Auspicious Muhurtham
-              </h3>
-              <p className="font-telugu text-muted mb-2" style={{ fontSize: '0.78rem' }}>
-                {invitationConfig.event.teluguTithi} • {invitationConfig.event.auspiciousMuhurtham}
-              </p>
-
               {timeLeft.isCompleted ? (
                 <div className="py-3 royal-hairline-band my-2">
                   <LotusMotif size={44} className="mb-2" />

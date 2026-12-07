@@ -1,7 +1,5 @@
 import React from 'react';
 import {
-  LotusMotif,
-  DiyaMotif,
   RangoliDivider
 } from './motifs/TraditionalMotifs';
 import { invitationConfig } from '../config/invitationConfig';
@@ -89,9 +87,6 @@ export const InvitationSection = () => {
                   >
                     నూతన గృహప్రవేశం &amp;&nbsp;శంకుస్థాపన మహోత్సవం
                   </h2>
-                  <p className="font-editorial text-muted mb-2" style={{ fontSize: 'clamp(0.78rem, 2vw, 0.95rem)' }}>
-                    ({invitationConfig.sacred.ceremonySubtitle})
-                  </p>
                 </div>
 
                 {/* Sacred Cow & Calf Entering the New Home (Go Pravesham) */}
@@ -187,19 +182,6 @@ export const InvitationSection = () => {
                       </div>
                     </div>
                   </div>
-                </div>
-
-                {/* Decorative Bottom Corner Diyas */}
-                <div className="d-flex justify-content-between align-items-center mt-3 pt-1">
-                  <DiyaMotif size={40} />
-                  <div className="d-flex align-items-center gap-2">
-                    <LotusMotif size={28} />
-                    <span className="font-royal text-gold-antique small letter-spacing-2">
-                      ॥ సర్వే జనాః సుఖినో భవన్తు ॥
-                    </span>
-                    <LotusMotif size={28} />
-                  </div>
-                  <DiyaMotif size={40} />
                 </div>
             </div>
           </div>

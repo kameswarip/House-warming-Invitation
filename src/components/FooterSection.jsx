@@ -5,9 +5,9 @@ import {
   DiyaMotif,
   KalashMotif
 } from './motifs/TraditionalMotifs';
-import { ChevronUp, Heart, Sparkles, Share2, Printer } from 'lucide-react';
+import { ChevronUp, Heart, Share2 } from 'lucide-react';
 
-export const FooterSection = ({ onShareClick, onPrintClick }) => {
+export const FooterSection = ({ onShareClick }) => {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -77,7 +77,7 @@ export const FooterSection = ({ onShareClick, onPrintClick }) => {
           </div>
         </div>
 
-        {/* Share & Print Action Controls */}
+        {/* Share Action Control */}
         <div className="mt-4 pt-2 d-flex flex-wrap justify-content-center gap-3 no-print">
           {onShareClick && (
             <button
@@ -87,17 +87,6 @@ export const FooterSection = ({ onShareClick, onPrintClick }) => {
             >
               <Share2 size={16} />
               <span>Share Invitation</span>
-            </button>
-          )}
-
-          {onPrintClick && (
-            <button
-              onClick={onPrintClick}
-              className="btn btn-sm btn-outline-warning rounded-pill px-4 py-2 d-inline-flex align-items-center gap-2 text-warning"
-              title="Print or Save Invitation as PDF"
-            >
-              <Printer size={16} />
-              <span>Print / Save PDF</span>
             </button>
           )}
         </div>
