@@ -24,19 +24,19 @@ export const FooterSection = ({ onShareClick, onPrintClick }) => {
 
         {/* Warm Cartoon Family Portrait */}
         <div className="my-3 mx-auto px-2" style={{ maxWidth: '460px' }}>
-          <img
-            src={`${import.meta.env.BASE_URL}family-portrait.jpg`}
-            alt="Medapati Family Warmly Welcomes You"
-            className="img-fluid mx-auto d-block rounded-4"
-            style={{
-              width: '100%',
-              maxHeight: '340px',
-              objectFit: 'cover',
-              objectPosition: 'top center',
-              border: '2px solid rgba(212, 175, 55, 0.8)',
-              boxShadow: '0 12px 32px rgba(0, 0, 0, 0.45), 0 0 22px rgba(212, 175, 55, 0.25)'
-            }}
-          />
+          <div className="royal-portrait-frame">
+            <img
+              src={`${import.meta.env.BASE_URL}family-portrait.jpg`}
+              alt="Medapati Family Warmly Welcomes You"
+              className="img-fluid mx-auto d-block rounded-3"
+              style={{
+                width: '100%',
+                maxHeight: '340px',
+                objectFit: 'cover',
+                objectPosition: 'top center'
+              }}
+            />
+          </div>
         </div>
 
         {/* Shloka Quote */}

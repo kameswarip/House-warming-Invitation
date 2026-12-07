@@ -62,14 +62,15 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Deep Royal Maroon Background with Subtle Gold Pattern */
+/* Deep Royal Maroon Background with Candlelight Spotlight & Subtle Gold Pattern */
 .indian-pattern-bg {
   background-color: #4A0E17;
   background-image:
-    radial-gradient(rgba(212, 175, 55, 0.1) 0.75px, transparent 0.75px),
-    linear-gradient(145deg, #4A0E17 0%, #670D1E 50%, #36070E 100%);
-  background-size: 32px 32px, 100% 100%;
-  background-attachment: scroll, fixed;
+    radial-gradient(ellipse at 50% 8%, rgba(255, 215, 130, 0.14) 0%, transparent 50%),
+    radial-gradient(rgba(212, 175, 55, 0.08) 0.75px, transparent 0.75px),
+    linear-gradient(155deg, #4A0E17 0%, #680D1E 45%, #2B040A 100%);
+  background-size: 100% 100%, 32px 32px, 100% 100%;
+  background-attachment: scroll, scroll, fixed;
   color: #FFF8E7 !important;
 }
 
@@ -962,6 +963,43 @@ body {
   background-color: #FFFFFF;
   border-bottom-color: #8B1E3F;
   box-shadow: 0 4px 14px rgba(197, 155, 39, 0.12);
+}
+
+/* Luxury Portrait Frame (Go Pravesham & Family Portrait) */
+.royal-portrait-frame {
+  padding: 6px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(255, 232, 163, 0.32), rgba(197, 155, 39, 0.12), rgba(255, 232, 163, 0.28));
+  border: 1px solid rgba(212, 175, 55, 0.6);
+  box-shadow:
+    0 18px 42px rgba(0, 0, 0, 0.45),
+    0 0 28px rgba(212, 175, 55, 0.18),
+    inset 0 0 12px rgba(255, 232, 163, 0.15);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.royal-portrait-frame:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 22px 48px rgba(0, 0, 0, 0.52),
+    0 0 36px rgba(212, 175, 55, 0.28),
+    inset 0 0 14px rgba(255, 232, 163, 0.22);
+}
+
+.countdown-num {
+  font-variant-numeric: tabular-nums;
+}
+
+.sacred-timeline-item {
+  transition: transform 0.3s ease;
+}
+
+.floating-audio-control {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  background: rgba(46, 5, 13, 0.86) !important;
+  border: 1px solid rgba(212, 175, 55, 0.65) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), 0 0 14px rgba(212, 175, 55, 0.2);
 }
 
 /* ============================================================

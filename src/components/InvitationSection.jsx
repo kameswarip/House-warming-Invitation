@@ -96,18 +96,18 @@ export const InvitationSection = () => {
 
                 {/* Sacred Cow & Calf Entering the New Home (Go Pravesham) */}
                 <div className="my-3 mx-auto" style={{ maxWidth: '380px' }}>
-                  <img
-                    src={`${import.meta.env.BASE_URL}go-pravesham.jpg`}
-                    alt="Sacred Cow and Calf Entering New Home - Go Pravesham"
-                    className="img-fluid mx-auto d-block rounded-4"
-                    style={{
-                      maxHeight: '340px',
-                      width: '100%',
-                      objectFit: 'cover',
-                      border: '2px solid rgba(212, 175, 55, 0.75)',
-                      boxShadow: '0 12px 32px rgba(0, 0, 0, 0.45), 0 0 22px rgba(212, 175, 55, 0.25)'
-                    }}
-                  />
+                  <div className="royal-portrait-frame">
+                    <img
+                      src={`${import.meta.env.BASE_URL}go-pravesham.jpg`}
+                      alt="Sacred Cow and Calf Entering New Home - Go Pravesham"
+                      className="img-fluid mx-auto d-block rounded-3"
+                      style={{
+                        maxHeight: '340px',
+                        width: '100%',
+                        objectFit: 'cover'
+                      }}
+                    />
+                  </div>
                   <div className="font-telugu text-gold-deep small mt-2 fw-semibold">
                     ॥ శుభ గో ప్రవేశం • Sacred Go Pravesham ॥
                   </div>
