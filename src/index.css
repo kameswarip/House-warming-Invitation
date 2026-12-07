@@ -23,12 +23,12 @@
   --color-text-dark: #2B1810;
   --color-text-muted: #6B5B52;
 
-  --font-serif-royal: 'Cinzel', 'Playfair Display', Georgia, serif;
-  --font-serif-decorative: 'Cinzel Decorative', 'Cinzel', serif;
-  --font-serif-editorial: 'Playfair Display', Georgia, serif;
-  --font-telugu: 'Noto Serif Telugu', Georgia, serif;
-  --font-script: 'Great Vibes', cursive;
-  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-serif-royal: 'Inter', 'Noto Serif Telugu', system-ui, -apple-system, sans-serif;
+  --font-serif-decorative: 'Inter', 'Noto Serif Telugu', system-ui, -apple-system, sans-serif;
+  --font-serif-editorial: 'Inter', 'Noto Serif Telugu', system-ui, -apple-system, sans-serif;
+  --font-telugu: 'Noto Serif Telugu', 'Inter', sans-serif;
+  --font-script: 'Inter', 'Noto Serif Telugu', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', 'Noto Serif Telugu', system-ui, -apple-system, sans-serif;
 
   --gold-gradient: linear-gradient(135deg, #BF953F 0%, #FCF6BA 25%, #B38728 50%, #FBF5B7 75%, #AA771C 100%);
   --gold-text-gradient: linear-gradient(135deg, #D4AF37 0%, #FFF2B2 30%, #FFE07D 50%, #FFF2B2 70%, #C59B27 100%);
