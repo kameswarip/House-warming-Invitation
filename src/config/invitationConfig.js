@@ -25,7 +25,7 @@ export const invitationConfig = {
 
   // Event Date & Time (ISO format for live countdown and calendar sync)
   event: {
-    dateFormatted: "Sunday, 13th Dec 2026 (Early Morning Monday)",
+    dateFormatted: "Sunday, 14th Dec 2026 (Early Morning Monday)",
     teluguTithi: "శ్రీ పరాభవ నామ సంవత్సరం • మార్గశిర శుద్ధ పంచమి • శ్రవణ నక్షత్రయుక్త ఆదివారం (తెల్లవారితే సోమవారం)",
     auspiciousMuhurtham: "03:55 AM (రాత్రి 03:55 ని||లకు • తెల్లవారితే సోమవారం)",
     // Target time for live countdown timer (Sunday 13 Dec night -> 14 Dec at 03:55 IST)
