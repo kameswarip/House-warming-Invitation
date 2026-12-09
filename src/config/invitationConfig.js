@@ -91,12 +91,12 @@ export const invitationConfig = {
   venue: {
     homeName: "Medapati's Harivillu (మేడపాటి హరివిల్లు)",
     plotDetails: "House No: 12-5, Street No: 2",
-    street: "Saradha Nagara, Kothuru Panchayati",
+    street: "Saradha Nagar, Kothuru Panchayati",
     landmark: "",
     city: "Anakapalle",
     state: "Andhra Pradesh",
     pincode: "531001",
-    fullAddress: "House No: 12-5, Street No: 2, Saradha Nagara, Kothuru Panchayati, Anakapalle - 531001",
+    fullAddress: "House No: 12-5, Street No: 2, Saradha Nagar, Kothuru Panchayati, Anakapalle - 531001",
     googleMapsUrl: "https://maps.google.com/?q=17.685861,82.993167",
     googleMapsEmbedUrl: "https://maps.google.com/maps?q=17.685861,82.993167&hl=en&z=16&output=embed",
     coordinates: {
@@ -130,7 +130,7 @@ export const invitationConfig = {
   // Share & Footer details
   share: {
     title: "Gruha Pravesham Invitation - Medapati Family",
-    text: "🌸 *Gruha Pravesham & Shankusthapanam Invitation* 🌸\n\nWith the divine blessings of the Almighty, we warmly invite you and your family to our new home's Ceremony on Sunday, 14th Dec 2026 (Early Morning Monday, 03:55 AM).\n\n📍 *Venue:* House No: 12-5, Street No: 2, Saradha Nagara, Kothuru Panchayati, Anakapalle - 531001.\n\nKindly view our digital invitation card here:",
+    text: "🌸 *Gruha Pravesham & Shankusthapanam Invitation* 🌸\n\nWith the divine blessings of the Almighty, we warmly invite you and your family to our new home's Ceremony on Sunday, 14th Dec 2026 (Early Morning Monday, 03:55 AM).\n\n📍 *Venue:* House No: 12-5, Street No: 2, Saradha Nagar, Kothuru Panchayati, Anakapalle - 531001.\n\nKindly view our digital invitation card here:",
   },
 
   footer: {
