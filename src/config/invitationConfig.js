@@ -25,7 +25,7 @@ export const invitationConfig = {
 
   // Event Date & Time (ISO format for live countdown and calendar sync)
   event: {
-    dateFormatted: "Sunday, 14th Dec 2026 (Early Morning Monday)",
+    dateFormatted: "Monday, 14th December 2026",
     teluguTithi: "శ్రీ పరాభవ నామ సంవత్సరం • మార్గశిర శుద్ధ పంచమి • శ్రవణ నక్షత్రయుక్త ఆదివారం (తెల్లవారితే సోమవారం)",
     auspiciousMuhurtham: "03:55 AM (రాత్రి 03:55 ని||లకు • తెల్లవారితే సోమవారం)",
     // Target time for live countdown timer (Sunday 13 Dec night -> 14 Dec at 03:55 IST)
@@ -130,7 +130,7 @@ export const invitationConfig = {
   // Share & Footer details
   share: {
     title: "Gruha Pravesham Invitation - Medapati Family",
-    text: "🌸 *Gruha Pravesham & Shankusthapanam Invitation* 🌸\n\nWith the divine blessings of the Almighty, we warmly invite you and your family to our new home's Ceremony on Sunday, 14th Dec 2026 (Early Morning Monday, 03:55 AM).\n\n📍 *Venue:* House No: 12-5, Street No: 2, Saradha Nagar, Kothuru Panchayati, Anakapalle - 531001.\n\nKindly view our digital invitation card here:",
+    text: "🌸 *Gruha Pravesham & Shankusthapanam Invitation* 🌸\n\nWith the divine blessings of the Almighty, we warmly invite you and your family to our new home's Ceremony on Monday, 14th December 2026 (03:55 AM).\n\n📍 *Venue:* House No: 12-5, Street No: 2, Saradha Nagar, Kothuru Panchayati, Anakapalle - 531001.\n\nKindly view our digital invitation card here:",
   },
 
   footer: {
