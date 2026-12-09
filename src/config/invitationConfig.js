@@ -17,7 +17,7 @@ export const invitationConfig = {
 
   // Family & Hosts Details
   family: {
-    hosts: "Medapati Sri Uma Maheswarrao & Smt. Annapurna",
+    hosts: "Medapati Sri Uma Maheswararao & Smt. Annapurna",
     hostsTelugu: "మేడపాటి శ్రీ ఉమామహేశ్వరరావు & శ్రీమతి అన్నపూర్ణ",
     elders: "With the Sacred Blessings of Medapati Family Elders",
     familySignature: "Medapati Family, Near & Dear",
@@ -109,7 +109,7 @@ export const invitationConfig = {
   rsvp: {
     deadline: "10th December 2026",
     primaryContact: {
-      name: "Sri Uma Maheswarrao",
+      name: "Sri Uma Maheswararao",
       phone: "+91 98765 43210",
       whatsappNumber: "919876543210", // format without + or spaces for wa.me
     },
