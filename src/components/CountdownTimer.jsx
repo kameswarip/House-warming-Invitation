@@ -68,7 +68,7 @@ export const CountdownTimer = () => {
                     The Sacred Gruha Pravesham is Here!
                   </h4>
                   <p className="font-royal text-muted mb-0">
-                    We eagerly await your gracious presence at Medapati Harivillu.
+                    We eagerly await your gracious presence at Medapati's Harivillu.
                   </p>
                 </div>
               ) : (

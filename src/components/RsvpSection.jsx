@@ -48,7 +48,7 @@ export const RsvpSection = () => {
       `🌸 *GRUHA PRAVESHAM RSVP* 🌸`,
       `Namaste *${invitationConfig.family.hosts}*,`,
       ``,
-      `We received your divine Gruha Pravesham invitation for *Sunday, 14th Dec 2026* at *Medapati Harivillu*.`,
+      `We received your divine Gruha Pravesham invitation for *Sunday, 14th Dec 2026* at *Medapati's Harivillu*.`,
       ``,
       `👤 *Guest Name:* ${formData.guestName.trim()}`,
       `👥 *Number of Guests:* ${formData.guestCount}`,
