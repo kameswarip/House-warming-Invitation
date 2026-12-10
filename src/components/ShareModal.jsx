@@ -1,13 +1,11 @@
 import React, { useState } from 'react';
 import { invitationConfig } from '../config/invitationConfig';
-import { 
-  X, 
-  Share2, 
-  MessageCircle, 
-  Copy, 
-  Check, 
-  Send,
-  Sparkles,
+import {
+  X,
+  MessageCircle,
+  Copy,
+  Check,
+  Download,
   Smartphone
 } from 'lucide-react';
 import { LotusMotif, OrnateCorner } from './motifs/TraditionalMotifs';
@@ -19,7 +17,9 @@ export const ShareModal = ({ isOpen, onClose }) => {
 
   const currentUrl = typeof window !== 'undefined' ? window.location.href : 'https://gruhapravesham.invitation.site';
 
-  const shareText = `${invitationConfig.share.text}\n${currentUrl}`;
+  const shareImageUrl = `${import.meta.env.BASE_URL}og-gruha-pravesham.jpg`;
+
+  const shareText = `${invitationConfig.share.title}\n${currentUrl}`;
 
   const handleWhatsAppShare = () => {
     const whatsappUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(shareText)}`;
@@ -27,18 +27,36 @@ export const ShareModal = ({ isOpen, onClose }) => {
   };
 
   const handleNativeShare = async () => {
-    if (navigator.share) {
-      try {
+    if (!navigator.share) {
+      handleCopyLink();
+      return;
+    }
+
+    try {
+      const response = await fetch(shareImageUrl);
+      const blob = await response.blob();
+      const file = new File([blob], 'gruha-pravesham-invitation.jpg', { type: 'image/jpeg' });
+
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
         await navigator.share({
           title: invitationConfig.share.title,
-          text: invitationConfig.share.text,
-          url: currentUrl,
+          text: `${invitationConfig.share.title}\n${currentUrl}`,
+          files: [file],
         });
-      } catch (err) {
-        console.log('Share canceled or failed', err);
+        return;
       }
-    } else {
-      handleCopyLink();
+    } catch {
+      // Fallback to URL-only native share
+    }
+
+    try {
+      await navigator.share({
+        title: invitationConfig.share.title,
+        text: invitationConfig.share.title,
+        url: currentUrl,
+      });
+    } catch (err) {
+      console.log('Share canceled or failed', err);
     }
   };
 
@@ -85,20 +103,38 @@ export const ShareModal = ({ isOpen, onClose }) => {
           </div>
 
           {/* Modal Body */}
-          <div className="modal-body py-4 text-center">
-            <p className="font-sans text-muted small mb-4">
-              Invite your dear friends, family, and loved ones to the Gruha Pravesham celebration via WhatsApp or direct link.
+          <div className="modal-body py-3 text-center">
+            <img
+              src={shareImageUrl}
+              alt="Gruha Pravesham Invitation Preview"
+              className="img-fluid rounded-3 mb-3 border border-warning"
+              style={{ maxHeight: '160px', width: '100%', objectFit: 'cover' }}
+            />
+            <p className="font-sans text-muted small mb-3">
+              Share the invitation link (with preview image) or download the Gruha Pravesham image to send directly on WhatsApp.
             </p>
 
             {/* WhatsApp Share Button */}
-            <div className="mb-3">
+            <div className="mb-2">
               <button
                 onClick={handleWhatsAppShare}
-                className="btn-royal-gold w-100 py-3 d-inline-flex align-items-center justify-content-center gap-2 border-0 shadow-sm"
+                className="btn-royal-gold w-100 py-2 d-inline-flex align-items-center justify-content-center gap-2 border-0 shadow-sm"
               >
-                <MessageCircle size={22} className="text-success" />
+                <MessageCircle size={20} className="text-success" />
                 <span>Share On WhatsApp</span>
               </button>
+            </div>
+
+            {/* Download Image Button */}
+            <div className="mb-2">
+              <a
+                href={shareImageUrl}
+                download="gruha-pravesham-invitation.jpg"
+                className="btn btn-royal-outline w-100 py-2 d-inline-flex align-items-center justify-content-center gap-2"
+              >
+                <Download size={18} />
+                <span>Download Invitation Image</span>
+              </a>
             </div>
 
             {/* Native Mobile Share if supported */}
