@@ -9,9 +9,9 @@ export const invitationConfig = {
     sloka: "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ । నిర్విఘ్నం కురు మే దేవ సర్వకార్యేషు సర్వదా ॥",
     blessingEnglish: "With the divine blessings of the Almighty, Lord Venkateswara Swamy, and our revered elders",
     blessingTelugu: "దైవ కృప మరియు పెద్దల ఆశీస్సులతో",
-    ceremonyTitle: "Gruha Pravesham & Shankusthapanam",
-    ceremonySubtitle: "Traditional Housewarming, Shankusthapanam & Vastu Shanti Celebration",
-    ceremonyTeluguTitle: "నూతన గృహప్రవేశం & శంకుస్థాపన మహోత్సవం",
+    ceremonyTitle: "Gruha Pravesham Ceremony",
+    ceremonySubtitle: "Traditional Housewarming & Vastu Shanti Celebration",
+    ceremonyTeluguTitle: "నూతన గృహప్రవేశ మహోత్సవం",
     invitationNote: "We cordially invite you and your family to join us in our joy and celebrations as we step into our new abode and seek divine blessings for health, peace, and prosperity.",
   },
 
@@ -30,8 +30,8 @@ export const invitationConfig = {
     auspiciousMuhurtham: "03:55 AM (రాత్రి 03:55 ని||లకు • తెల్లవారితే సోమవారం)",
     // Target time for live countdown timer (Sunday 13 Dec night -> 14 Dec at 03:55 IST)
     targetCountdownDate: "2026-12-14T03:55:00+05:30",
-    calendarSummary: "Gruha Pravesham & Shankusthapanam - Medapati Family",
-    calendarDescription: "Join us for the auspicious Gruha Pravesham & Shankusthapanam Ceremony and Lunch Feast at Medapati's Harivillu, Anakapalle.",
+    calendarSummary: "Gruha Pravesham Ceremony - Medapati Family",
+    calendarDescription: "Join us for the auspicious Gruha Pravesham Ceremony and Lunch Feast at Medapati's Harivillu, Anakapalle.",
   },
 
   // Detailed Rituals Schedule
@@ -130,7 +130,7 @@ export const invitationConfig = {
   // Share & Footer details
   share: {
     title: "Gruha Pravesham Invitation - Medapati Family",
-    text: "🌸 *Gruha Pravesham & Shankusthapanam Invitation* 🌸\n\nWith the divine blessings of the Almighty, we warmly invite you and your family to our new home's Ceremony on Monday, 14th December 2026 (03:55 AM).\n\n📍 *Venue:* House No: 12-5, Street No: 2, Saradha Nagar, Kothuru Panchayati, Anakapalle - 531001.\n\nKindly view our digital invitation card here:",
+    text: "🌸 *Gruha Pravesham Invitation* 🌸\n\nWith the divine blessings of the Almighty, we warmly invite you and your family to our new home's Ceremony on Monday, 14th December 2026 (03:55 AM).\n\n📍 *Venue:* House No: 12-5, Street No: 2, Saradha Nagar, Kothuru Panchayati, Anakapalle - 531001.\n\nKindly view our digital invitation card here:",
   },
 
   footer: {

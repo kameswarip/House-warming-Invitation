@@ -85,7 +85,7 @@ export const InvitationSection = () => {
                       letterSpacing: '0.03em'
                     }}
                   >
-                    Gruha Pravesham &amp;&nbsp;Shankusthapanam
+                    Gruha Pravesham Ceremony
                   </h1>
                   <h2
                     className="font-telugu text-maroon-royal fw-bold mb-1"
@@ -94,7 +94,7 @@ export const InvitationSection = () => {
                       lineHeight: 1.4
                     }}
                   >
-                    నూతన గృహప్రవేశం &amp;&nbsp;శంకుస్థాపన మహోత్సవం
+                    నూతన గృహప్రవేశ మహోత్సవం
                   </h2>
                 </div>
 
@@ -184,7 +184,7 @@ export const InvitationSection = () => {
                           {invitationConfig.event.auspiciousMuhurtham}
                         </div>
                         <div className="small text-gold-deep fw-semibold">
-                          Gruha Pravesham &amp; Shankusthapanam
+                          Subha Muhurtham (Gruha Pravesham)
                         </div>
                       </div>
                     </div>
