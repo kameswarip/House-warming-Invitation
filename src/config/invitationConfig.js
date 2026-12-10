@@ -8,7 +8,7 @@ export const invitationConfig = {
     ganeshaTelugu: "॥ ఓం శ్రీ గణేశాయ నమః ॥",
     sloka: "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ । నిర్విఘ్నం కురు మే దేవ సర్వకార్యేషు సర్వదా ॥",
     blessingEnglish: "With the divine blessings of the Almighty, Lord Venkateswara Swamy, and our revered elders",
-    blessingTelugu: "దైవ కృప మరియు పెద్దల ఆశీస్సులతో",
+    blessingTelugu: "",
     ceremonyTitle: "Gruha Pravesham Ceremony",
     ceremonySubtitle: "Traditional Housewarming & Vastu Shanti Celebration",
     ceremonyTeluguTitle: "నూతన గృహప్రవేశ మహోత్సవం",
@@ -19,7 +19,7 @@ export const invitationConfig = {
   family: {
     hosts: "Medapati Sri Uma Maheswararao & Smt. Annapurna",
     hostsTelugu: "మేడపాటి శ్రీ ఉమామహేశ్వరరావు & శ్రీమతి అన్నపూర్ణ",
-    elders: "With the Sacred Blessings of Medapati Family Elders",
+    elders: "With the Blessings of Gods",
     familySignature: "Medapati Family, Near & Dear",
   },
 

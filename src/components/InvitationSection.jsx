@@ -50,9 +50,6 @@ export const InvitationSection = () => {
                   >
                     {invitationConfig.sacred.blessingEnglish}
                   </div>
-                  <div className="font-telugu text-maroon-royal small">
-                    {invitationConfig.sacred.blessingTelugu}
-                  </div>
                 </div>
 
                 {/* Blessings of Elders */}
