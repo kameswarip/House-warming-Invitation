@@ -52,13 +52,6 @@ export const InvitationSection = () => {
                   </div>
                 </div>
 
-                {/* Blessings of Elders */}
-                <div className="my-2 px-2">
-                  <span className="font-royal small fw-bold text-maroon-royal">
-                    {invitationConfig.family.elders}
-                  </span>
-                </div>
-
                 <RangoliDivider className="my-2" />
 
                 {/* Main Invitation Title */}
