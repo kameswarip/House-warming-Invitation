@@ -5,7 +5,7 @@
 export const invitationConfig = {
   // Sacred Invocations & Titles
   sacred: {
-    ganeshaTelugu: "॥ శ్రీ గణేశాయ నమః ॥",
+    ganeshaTelugu: "॥ ఓం శ్రీ గణేశాయ నమః ॥",
     sloka: "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ । నిర్విఘ్నం కురు మే దేవ సర్వకార్యేషు సర్వదా ॥",
     blessingEnglish: "With the divine blessings of the Almighty, Lord Venkateswara Swamy, and our revered elders",
     blessingTelugu: "దైవ కృప మరియు పెద్దల ఆశీస్సులతో",
@@ -70,12 +70,12 @@ export const invitationConfig = {
     },
     {
       time: "03:55 AM (Night)",
-      title: "5. Shanku Pooja (Shankusthapanam & Gruha Pravesham)",
-      teluguTitle: "శంకు పూజ • శంకుస్థాపన & శుభ గృహప్రవేశం",
-      description: "Auspicious Shanku Pooja, Shankusthapanam, and sacred first entry into the threshold during Sravana Nakshatrayuktha Sudda Panchami.",
+      title: "5. Gruha Pravesham & Palu Ponginchadam",
+      teluguTitle: "శుభ గృహప్రవేశం & పాలు పొంగించడం",
+      description: "Auspicious entry into the new home and traditional boiling of milk (Palu Ponginchadam) during Sravana Nakshatrayuktha Sudda Panchami.",
       icon: "crown",
       isMuhurtham: true,
-      image: "poojas/shanku-pooja.jpg",
+      image: "poojas/palu-ponginchadam.jpg",
     },
     {
       time: "09:00 AM",
